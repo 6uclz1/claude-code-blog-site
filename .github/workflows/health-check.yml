@@ -15,7 +15,7 @@ on:
       - 'scripts/lib/date.ts'
       - 'scripts/lib/rss.ts'
       - 'tests/check-site-health.test.ts'
-  # 日次記事は 8:00 JST に作られる。その2時間後に確認する
+  # 日次記事は 7:43 JST に作られる。その2時間あまり後に確認する
   schedule:
     - cron: '0 1 * * *'
   workflow_dispatch:
