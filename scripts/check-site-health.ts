@@ -8,17 +8,17 @@
  *
  *   - サイトが応答するか
  *   - フィードが壊れていないか（空タイトル・URL重複）
- *   - 最新記事が古すぎないか（日次更新が止まっていないか）
+ *   - 締め切りを過ぎた日の記事が出ているか（日次更新が止まっていないか）
  *
  * を確かめる。定期実行して、問題があれば issue を立てるのに使う。
  *
  * 使い方:
- *     npm run health-check -- --feed https://example.com/feed.xml --max-age-hours 36
+ *     npm run health-check -- --feed https://example.com/feed.xml --max-delay-hours 18
  */
 
 import { parseAtomFeed } from './lib/atom.ts';
 import { parseFlags, parseNumber, runIfMain } from './lib/cli.ts';
-import { formatCivilDate, jstDateOf, yesterdayInJst } from './lib/date.ts';
+import { addDays, type CivilDate, formatCivilDate, jstDateOf } from './lib/date.ts';
 import { fetchText } from './lib/http.ts';
 import { describeError } from './lib/logger.ts';
 import { entryDatesJst, HATENA_RSS_URL, parseFeed as parseBookmarkFeed } from './lib/rss.ts';
@@ -27,14 +27,20 @@ import { createXmlParser, isNode } from './lib/xml-node.ts';
 const DEFAULT_FEED_URL = 'https://6uclz1.github.io/claude-code-blog-site/feed.xml';
 
 /**
- * 最新記事の許容される古さ（時間）。
- *
- * 日次記事の date は実行時刻ではなく対象日の 09:00 JST に固定されている
- * （scripts/lib/date.ts の postDateStamp）。D日 08:00 JST の実行が作るのは
- * D-1日 09:00 JST の記事なので、健全なら 10:00 JST の点検時点で必ず約25時間前。
- * 1回飛べば約49時間前になる。36時間はその中間で、正常時に鳴らず1回の失敗を逃さない。
+ * D日の記事を作る日次実行の予定時刻（D+1日の 0:00 JST からの分）。
+ * update-blog.yml の cron `43 22 * * *`（UTC）= 07:43 JST。
  */
-const DEFAULT_MAX_AGE_HOURS = 36;
+const GENERATION_MINUTES_AFTER_MIDNIGHT_JST = 7 * 60 + 43;
+
+/**
+ * 日次実行が予定時刻からどれだけ遅れても異常としないか（時間）。
+ *
+ * GitHub Actions の schedule は混雑時に大きく遅れる。2026-12-10〜12 は記事の生成が
+ * 予定より約13時間遅れ（19:50〜20:59 JST）、点検も 0 時 JST を回ってから動いた。
+ * 以前は「最新記事が36時間以内か」を実時刻で測っていたため、記事が毎日出ているのに
+ * 3日続けて異常を報告した。予定時刻＋この猶予を過ぎてもその日の記事が無いときだけ鳴らす
+ */
+const DEFAULT_MAX_DELAY_HOURS = 18;
 
 const FETCH_TIMEOUT_MS = 30_000;
 
@@ -61,7 +67,8 @@ export function parseFeed(xml: string): FeedEntry[] {
 }
 
 export interface CheckOptions {
-  maxAgeHours: number;
+  /** 日次実行の予定時刻からの遅れの許容（時間） */
+  maxDelayHours: number;
   minEntries: number;
   now?: Date;
   /** 更新停止と「対象日にブックマークがない正常な停止」を区別するための元RSS */
@@ -72,7 +79,7 @@ export interface CheckOptions {
 export function checkEntries(entries: FeedEntry[], options: CheckOptions): string[] {
   return [
     ...structureProblems(entries, options.minEntries),
-    ...freshnessProblems(entries, options.maxAgeHours, options.now ?? new Date()),
+    ...freshnessProblems(entries, options.maxDelayHours, options.now ?? new Date()),
   ];
 }
 
@@ -102,24 +109,42 @@ function structureProblems(entries: FeedEntry[], minEntries: number): string[] {
 }
 
 /**
+ * 記事が出ているべき最後の日。
+ *
+ * D日の記事は D+1日 07:43 JST の実行で作られる。その予定時刻に
+ * maxDelayHours を足した時刻を過ぎていれば D日分は締め切り済み。
+ */
+export function latestDueDate(now: Date, maxDelayHours: number): CivilDate {
+  const shifted = new Date(
+    now.getTime() - (GENERATION_MINUTES_AFTER_MIDNIGHT_JST * 60_000 + maxDelayHours * MS_PER_HOUR)
+  );
+  return addDays(jstDateOf(shifted), -1);
+}
+
+/** 最新記事が締め切り済みの日に追いついていなければ true */
+function isBehind(newest: Date, now: Date, maxDelayHours: number): boolean {
+  return formatCivilDate(jstDateOf(newest)) < formatCivilDate(latestDueDate(now, maxDelayHours));
+}
+
+/**
  * 「更新が止まった」を捕まえるのがこの検査の主目的。
  * 最新1件だけ見れば足りる（古い記事の日付は変わらない）
  */
-function freshnessProblems(entries: FeedEntry[], maxAgeHours: number, now: Date): string[] {
+function freshnessProblems(entries: FeedEntry[], maxDelayHours: number, now: Date): string[] {
   const newest = newestTimestamp(entries);
   if (newest === undefined) {
     return entries.length > 0 ? ['フィードの記事に読める日付がありません'] : [];
   }
 
-  const ageHours = hoursBetween(newest, now);
-  if (ageHours > maxAgeHours) {
+  if (isBehind(newest, now, maxDelayHours)) {
     return [
-      `最新記事が ${Math.floor(ageHours)} 時間前で止まっています` +
-        `（${maxAgeHours} 時間以内を期待）。自動更新が動いていない可能性があります`,
+      `最新記事は ${formatCivilDate(jstDateOf(newest))} 分で止まっています` +
+        `（${formatCivilDate(latestDueDate(now, maxDelayHours))} 分まで出ているはず）。` +
+        '自動更新が動いていない可能性があります',
     ];
   }
   // 未来の日付は、生成時に実行時刻を使ってしまったときに出る典型的な壊れ方
-  if (ageHours < -24) {
+  if (hoursBetween(newest, now) < -24) {
     return [`最新記事の日付が未来になっています: ${newest.toISOString()}`];
   }
   return [];
@@ -141,7 +166,7 @@ function newestTimestamp(entries: FeedEntry[]): Date | undefined {
 }
 
 /**
- * 最後に公開した日より後で、すでに日次生成の対象になったブックマークがあるか。
+ * 最後に公開した日より後で、記事の締め切り（latestDueDate）を過ぎたブックマークがあるか。
  *
  * 当日のブックマークは翌朝にまとめるため、まだ記事がなくても異常ではない。
  * 空のRSSは正常だが、壊れたRSSや日付を読めない記事で停止を見逃さないようにする。
@@ -149,7 +174,8 @@ function newestTimestamp(entries: FeedEntry[]): Date | undefined {
 export function hasUnpublishedBookmarks(
   xml: string,
   latestPublished: Date,
-  now: Date = new Date()
+  now: Date = new Date(),
+  maxDelayHours: number = DEFAULT_MAX_DELAY_HOURS
 ): boolean {
   let document: unknown;
   try {
@@ -166,7 +192,7 @@ export function hasUnpublishedBookmarks(
   }
 
   const publishedDate = formatCivilDate(jstDateOf(latestPublished));
-  const latestExpectedDate = formatCivilDate(yesterdayInJst(now));
+  const latestExpectedDate = formatCivilDate(latestDueDate(now, maxDelayHours));
 
   for (const bookmark of parseBookmarkFeed(xml)) {
     const dates = entryDatesJst(bookmark);
@@ -224,15 +250,20 @@ export async function checkSite(
   const newest = newestTimestamp(entries);
   let sourceIdle = false;
   let sourceProblem: string | undefined;
-  if (options.sourceFeed && newest && hoursBetween(newest, now) > options.maxAgeHours) {
+  if (options.sourceFeed && newest && isBehind(newest, now, options.maxDelayHours)) {
     try {
-      sourceIdle = !hasUnpublishedBookmarks(await fetchFeed(options.sourceFeed), newest, now);
+      sourceIdle = !hasUnpublishedBookmarks(
+        await fetchFeed(options.sourceFeed),
+        newest,
+        now,
+        options.maxDelayHours
+      );
     } catch (error) {
       sourceProblem = `ブックマーク元を確認できません: ${describeError(error)}`;
     }
   }
 
-  if (!sourceIdle) problems.push(...freshnessProblems(entries, options.maxAgeHours, now));
+  if (!sourceIdle) problems.push(...freshnessProblems(entries, options.maxDelayHours, now));
   if (sourceProblem) problems.push(sourceProblem);
 
   return {
@@ -250,7 +281,7 @@ interface CliArgs extends CheckOptions {
 export function parseArgs(argv: string[]): CliArgs {
   const args: CliArgs = {
     feed: DEFAULT_FEED_URL,
-    maxAgeHours: DEFAULT_MAX_AGE_HOURS,
+    maxDelayHours: DEFAULT_MAX_DELAY_HOURS,
     minEntries: 1,
     sourceFeed: HATENA_RSS_URL,
   };
@@ -259,8 +290,8 @@ export function parseArgs(argv: string[]): CliArgs {
     '--feed': (value) => {
       args.feed = value();
     },
-    '--max-age-hours': (value) => {
-      args.maxAgeHours = parseNumber('--max-age-hours', value());
+    '--max-delay-hours': (value) => {
+      args.maxDelayHours = parseNumber('--max-delay-hours', value());
     },
     '--source-feed': (value) => {
       args.sourceFeed = value();

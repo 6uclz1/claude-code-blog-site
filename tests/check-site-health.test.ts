@@ -6,14 +6,18 @@ import {
   checkEntries,
   checkSite,
   hasUnpublishedBookmarks,
+  latestDueDate,
   main,
   parseArgs,
   parseFeed,
   type FeedEntry,
 } from '../scripts/check-site-health.ts';
+import { formatCivilDate } from '../scripts/lib/date.ts';
 import { okResponse } from './helpers.ts';
 
 const HOUR = 3_600_000;
+// 2026-07-28 09:00 JST。07-26 分の締め切り（07-27 07:43 JST + 18時間 = 07-28 01:43 JST）は
+// 過ぎ、07-27 分（07-28 07:43 JST + 18時間）はまだ
 const NOW = new Date('2026-07-28T00:00:00Z');
 
 const hoursAgo = (hours: number) => new Date(NOW.getTime() - hours * HOUR).toISOString();
@@ -54,7 +58,7 @@ function bookmarkFeed(...dates: string[]): string {
 </rdf:RDF>`;
 }
 
-const options = { maxAgeHours: 36, minEntries: 1, now: NOW };
+const options = { maxDelayHours: 18, minEntries: 1, now: NOW };
 const sourceOptions = { ...options, sourceFeed: 'https://example.com/bookmarks.xml' };
 
 afterEach(() => {
@@ -106,8 +110,17 @@ describe('checkEntries', () => {
     expect(problems[0]).toMatch(/自動更新が動いていない/);
   });
 
-  it('しきい値ちょうどは正常とする', () => {
-    expect(checkEntries(entries({ updated: hoursAgo(36) }), options)).toEqual([]);
+  it('締め切り済みの最後の日（07-26）の記事が出ていれば正常とする', () => {
+    expect(checkEntries(entries({ updated: '2026-07-26T00:00:00Z' }), options)).toEqual([]);
+  });
+
+  it('締め切り済みの日（07-26）の記事が無ければ止まっていると判断する', () => {
+    const problems = checkEntries(entries({ updated: '2026-07-25T00:00:00Z' }), options);
+
+    expect(problems).toEqual([
+      '最新記事は 2026-07-25 分で止まっています（2026-07-26 分まで出ているはず）。' +
+        '自動更新が動いていない可能性があります',
+    ]);
   });
 
   it('最新記事が新しければ古い記事があっても問題にしない', () => {
@@ -194,15 +207,47 @@ describe('checkSite', () => {
     expect(result.problems).toEqual([]);
   });
 
-  it('古い記事の後に前日分のブックマークがあれば停止を検知する', async () => {
+  it('古い記事の後に締め切り済みの日のブックマークがあれば停止を検知する', async () => {
     const result = await checkSite('https://example.com/feed.xml', sourceOptions, async (url) =>
       url === sourceOptions.sourceFeed
-        ? bookmarkFeed(hoursAgo(12))
+        ? bookmarkFeed(hoursAgo(36))
         : feed(entry({ updated: hoursAgo(72) }))
     );
 
     expect(result.ok).toBe(false);
     expect(result.problems.join()).toMatch(/自動更新が動いていない/);
+  });
+
+  it('日次実行が大きく遅れていても、記事が毎日出ていれば異常にしない', async () => {
+    // 2026-12-12 の実例: 12-11 分の記事は 20:59 JST に生成され、点検は 12-13 00:19 JST に
+    // 動いた。12-12 のブックマークはまだ締め切り前（12-13 07:43 JST の実行の対象）
+    const now = new Date('2026-12-12T15:19:14Z');
+    const result = await checkSite(
+      'https://example.com/feed.xml',
+      { ...sourceOptions, now },
+      async (url) =>
+        url === sourceOptions.sourceFeed
+          ? bookmarkFeed('2026-12-12T10:00:00+09:00', '2026-12-11T10:00:00+09:00')
+          : feed(entry({ updated: '2026-12-11T00:00:00Z' }))
+    );
+
+    expect(result).toMatchObject({ ok: true });
+    expect(result.problems).toEqual([]);
+  });
+
+  it('遅れの猶予を過ぎても前日分が出ていなければ停止を検知する', async () => {
+    const now = new Date('2026-12-12T17:00:00Z'); // 12-11 分の締め切り（12-13 01:43 JST）の後
+    const result = await checkSite(
+      'https://example.com/feed.xml',
+      { ...sourceOptions, now },
+      async (url) =>
+        url === sourceOptions.sourceFeed
+          ? bookmarkFeed('2026-12-11T10:00:00+09:00')
+          : feed(entry({ updated: '2026-12-10T00:00:00Z' }))
+    );
+
+    expect(result.ok).toBe(false);
+    expect(result.problems.join()).toMatch(/2026-12-10 分で止まっています/);
   });
 
   it('当日のブックマークは翌朝の生成対象なので停止とみなさない', async () => {
@@ -238,6 +283,24 @@ describe('checkSite', () => {
   });
 });
 
+describe('latestDueDate', () => {
+  const due = (iso: string) => formatCivilDate(latestDueDate(new Date(iso), 18));
+
+  it('D日分は D+1日 07:43 JST から18時間後に締め切りになる', () => {
+    // 12-11 分の締め切りは 12-13 01:43 JST = 12-12 16:43 UTC
+    expect(due('2026-12-12T16:42:59Z')).toBe('2026-12-10');
+    expect(due('2026-12-12T16:43:00Z')).toBe('2026-12-11');
+  });
+
+  it('予定どおりの点検時刻（10:00 JST）では前々日分までを求める', () => {
+    expect(due('2026-12-13T01:00:00Z')).toBe('2026-12-11');
+  });
+
+  it('猶予を0にすると生成予定時刻ちょうどで締め切る', () => {
+    expect(formatCivilDate(latestDueDate(new Date('2026-12-12T22:43:00Z'), 0))).toBe('2026-12-12');
+  });
+});
+
 describe('hasUnpublishedBookmarks', () => {
   const latestPublished = new Date(hoursAgo(72));
 
@@ -252,13 +315,13 @@ describe('hasUnpublishedBookmarks', () => {
 
 describe('parseArgs', () => {
   it('既定値を持つ', () => {
-    expect(parseArgs([])).toMatchObject({ maxAgeHours: 36, minEntries: 1 });
+    expect(parseArgs([])).toMatchObject({ maxDelayHours: 18, minEntries: 1 });
   });
 
   it('引数を読む', () => {
-    expect(parseArgs(['--feed', 'https://example.com/f.xml', '--max-age-hours=48'])).toMatchObject({
+    expect(parseArgs(['--feed', 'https://example.com/f.xml', '--max-delay-hours=24'])).toMatchObject({
       feed: 'https://example.com/f.xml',
-      maxAgeHours: 48,
+      maxDelayHours: 24,
     });
   });
 
@@ -276,7 +339,7 @@ describe('parseArgs', () => {
 describe('main', () => {
   it('正常なら 0 を返す', async () => {
     // main() は options を受け取らず実時刻で判定するため、記事の日時も実時刻から
-    // 作る。固定の NOW を使うと、その時刻から36時間経った日にこのテストが落ちる。
+    // 作る。固定の NOW を使うと、その日の締め切りを過ぎた日にこのテストが落ちる。
     const fresh = entry({ updated: new Date(Date.now() - 6 * HOUR).toISOString() });
     vi.stubGlobal('fetch', async () => okResponse(feed(fresh), 'application/xml'));
     vi.spyOn(process.stdout, 'write').mockReturnValue(true);
