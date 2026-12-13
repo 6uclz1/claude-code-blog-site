@@ -20,10 +20,10 @@ on:
     - cron: '0 1 * * *'
   workflow_dispatch:
     inputs:
-      max_age_hours:
-        description: '最新記事の許容される古さ（時間）'
+      max_delay_hours:
+        description: '日次実行（07:43 JST）の遅れを何時間まで許容するか'
         required: false
-        default: '36'
+        default: '18'
 
 permissions:
   contents: read
@@ -50,7 +50,7 @@ jobs:
         env:
           FEED_URL: https://6uclz1.github.io/claude-code-blog-site/feed.xml
           SOURCE_FEED_URL: https://b.hatena.ne.jp/Buchi_6uclz1/rss
-          MAX_AGE_HOURS: ${{ inputs.max_age_hours || '36' }}
+          MAX_DELAY_HOURS: ${{ inputs.max_delay_hours || '18' }}
         run: |
           set -euo pipefail
           # --silent で npm 自身のエラー出力を抑える。
@@ -58,7 +58,7 @@ jobs:
           npm run --silent health-check -- \
             --feed "$FEED_URL" \
             --source-feed "$SOURCE_FEED_URL" \
-            --max-age-hours "$MAX_AGE_HOURS" \
+            --max-delay-hours "$MAX_DELAY_HOURS" \
             --min-entries 1 2>&1 | tee health-check.log
 
       - name: Read check output

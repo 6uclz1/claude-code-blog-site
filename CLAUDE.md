@@ -63,8 +63,12 @@ cannot notice the ways this repo breaks *quietly* — the cron stops firing, a r
 green without producing a post, or Pages keeps serving a stale artifact. `health-check.yml`
 covers that gap: it runs daily (2h after the daily post) and `scripts/check-site-health.ts`
 fetches the **published** `feed.xml` to check that it parses, has no empty titles or
-duplicate URLs, and that the newest entry is not older than `--max-age-hours` (36h — 24h
-would false-alarm depending on when the run lands). A problem opens a `site-health` issue.
+duplicate URLs, and that the post for every day whose deadline has passed is out. Day D's
+post is due at the daily run's scheduled time (D+1 07:43 JST) plus `--max-delay-hours`
+(18h), not at a fixed age measured from "now": GitHub's `schedule` runs drifted ~13h late in
+December 2026, and the old "newest entry within 36h" rule false-alarmed for three days while
+posts were in fact published daily. If the newest post is behind, the Hatena RSS is checked
+and a day with no bookmarks is not an anomaly. A problem opens a `site-health` issue.
 
 ### Docker Development (Recommended)
 ```bash
