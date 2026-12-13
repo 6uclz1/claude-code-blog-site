@@ -3,14 +3,11 @@ layout: post
 title: "はてなブックマーク 2026年05月21日 の記事まとめ (3件)"
 date: 2026-05-22 08:56:52 +0900
 permalink: /2026/05/21/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年05月21日分の3件の記事をまとめました。
-
-- Claude Enterprise を全社に安全に展開するために、SCIM × IaC で権限運用を整備した話 - freee Developers Hub
-
-- 川崎重工、フィジカルAIでNVIDIAと協業　米西海岸にロボ拠点 - 日本経済新聞
-
-- https://x.com/ockeghem/status/2057234718022926619?s=12
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年05月21日分の3件の記事をまとめました。
+  - Claude Enterprise を全社に安全に展開するために、SCIM × IaC で権限運用を整備した話 - freee Developers Hub
+  - 川崎重工、フィジカルAIでNVIDIAと協業　米西海岸にロボ拠点 - 日本経済新聞
+  - https://x.com/ockeghem/status/2057234718022926619?s=12 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年05月21日分の3件の記事をまとめました。

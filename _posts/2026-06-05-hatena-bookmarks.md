@@ -3,18 +3,13 @@ layout: post
 title: "はてなブックマーク 2026年06月05日 の記事まとめ (5件)"
 date: 2026-06-05 09:00:00 +0900
 permalink: /2026/06/05/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月05日分の5件の記事をまとめました。
-
-- AIネイティブな開発プロセスへの移行、はじめました — SmartHR勤怠管理の開発チームの取り組み - SmartHR Tech Blog
-
-- Using LLMs to secure source code | Claude
-
-- GitHub - anthropics/defending-code-reference-harness: Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize
-
-- GoogleがAIとセッションできる音楽生成AI「Magenta RealTime 2」を公開＆DAWプラグインや楽器アプリも無料公開
-
-- コーディングエージェントの登場後に読む本が変わった - 覚書
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月05日分の5件の記事をまとめました。
+  - AIネイティブな開発プロセスへの移行、はじめました — SmartHR勤怠管理の開発チームの取り組み - SmartHR Tech Blog
+  - Using LLMs to secure source code | Claude
+  - GitHub - anthropics/defending-code-reference-harness: Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize
+  - GoogleがAIとセッションできる音楽生成AI「Magenta RealTime 2」を公開＆DAWプラグインや楽器アプリも無料公開
+  - コーディングエージェントの登場後に読む本が変わった - 覚書 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年06月05日分の5件の記事をまとめました。

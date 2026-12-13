@@ -3,26 +3,17 @@ layout: post
 title: "はてなブックマーク 2026年06月18日 の記事まとめ (9件)"
 date: 2026-06-18 09:00:00 +0900
 permalink: /2026/06/18/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月18日分の9件の記事をまとめました。
-
-- 「文字を打つたびに楽しくなる」究極のタイピング体験を追求した分割キーボード「Keychron Orca echo」 ｜ CoSTORY
-
-- ハーネスエンジニアリングをやりすぎた話 ~そのハーネスは解体された~
-
-- 三菱重工業が迎撃ドローン分野に参入、3カ月で量産試作機を開発
-
-- 偏差値40高校生による英検2級｜どわ
-
-- Claude Code生成のデザイン大幅改善可能に。「Claude Design」大型アップデート
-
-- https://x.com/Masa_Mimura/status/2067164099944034486?s=20
-
-- [Beginner Guide] From Deck List to First Valid Sub
-
-- GitHub - auth0/auth0-checkmate
-
-- Cursor · Origin
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月18日分の9件の記事をまとめました。
+  - 「文字を打つたびに楽しくなる」究極のタイピング体験を追求した分割キーボード「Keychron Orca echo」 ｜ CoSTORY
+  - ハーネスエンジニアリングをやりすぎた話 ~そのハーネスは解体された~
+  - 三菱重工業が迎撃ドローン分野に参入、3カ月で量産試作機を開発
+  - 偏差値40高校生による英検2級｜どわ
+  - Claude Code生成のデザイン大幅改善可能に。「Claude Design」大型アップデート
+  - https://x.com/Masa_Mimura/status/2067164099944034486?s=20
+  - [Beginner Guide] From Deck List to First Valid Sub
+  - GitHub - auth0/auth0-checkmate
+  - Cursor · Origin 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年06月18日分の9件の記事をまとめました。

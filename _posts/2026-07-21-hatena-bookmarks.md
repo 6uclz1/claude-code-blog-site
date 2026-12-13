@@ -3,22 +3,15 @@ layout: post
 title: "はてなブックマーク 2026年07月21日 の記事まとめ (7件)"
 date: 2026-07-22 08:53:05 +0900
 permalink: /2026/07/21/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年07月21日分の7件の記事をまとめました。
-
-- Claude Code Web の Routine で日々の開発を自動化する
-
-- WebARGプレイ補助ツールまとめ｜kai
-
-- 飛ぶか「日の丸ジェット」　MRJ頓挫3年、自前から国際連携に転換 - 日本経済新聞
-
-- 「AIコーディングブーム」が去ったUSで、エンジニアに求められる「本体の強さ」
-
-- docker compose up だけでシークレットを注入する docker-valsの紹介
-
-- Agent swarms and the new model economics · Cursor
-
-- https://r.jina.ai/
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年07月21日分の7件の記事をまとめました。
+  - Claude Code Web の Routine で日々の開発を自動化する
+  - WebARGプレイ補助ツールまとめ｜kai
+  - 飛ぶか「日の丸ジェット」　MRJ頓挫3年、自前から国際連携に転換 - 日本経済新聞
+  - 「AIコーディングブーム」が去ったUSで、エンジニアに求められる「本体の強さ」
+  - docker compose up だけでシークレットを注入する docker-valsの紹介
+  - Agent swarms and the new model economics · Cursor
+  - https://r.jina.ai/ 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年07月21日分の7件の記事をまとめました。

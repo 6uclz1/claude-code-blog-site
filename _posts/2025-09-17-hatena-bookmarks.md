@@ -3,26 +3,17 @@ layout: post
 title: "はてなブックマーク 2025年09月17日 の記事まとめ (9件)"
 date: 2025-09-18 08:15:52 +0900
 permalink: /2025/09/17/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2025年09月17日分の9件の記事をまとめました。
-
-- Mathcha - Online Math Editor
-
-- デザイン思考とは何か？「デザイン思考基礎」講師：齊藤滋規｜NVCA講義プログラム
-
-- NTTと三菱重工、世界最高効率のレーザー給電に成功 - 日本経済新聞
-
-- https://x.com/DavidOndrej1/status/1965489444200317392
-
-- 組立説明書のイラストを頼んだら「Gemini」が期待を軽々越えてきた話｜山下義弘／ドケットストアの人
-
-- Nyx UI
-
-- ctrl/tinycolor and 40+ NPM Packages Compromised - StepSecurity
-
-- 『ctrl/tinycolor and 40+ NPM Packages Compromised - StepSecurity』へのコメント
-
-- リモートワークするなら「サボってると思われてる」を前提に動け｜すてぃお
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2025年09月17日分の9件の記事をまとめました。
+  - Mathcha - Online Math Editor
+  - デザイン思考とは何か？「デザイン思考基礎」講師：齊藤滋規｜NVCA講義プログラム
+  - NTTと三菱重工、世界最高効率のレーザー給電に成功 - 日本経済新聞
+  - https://x.com/DavidOndrej1/status/1965489444200317392
+  - 組立説明書のイラストを頼んだら「Gemini」が期待を軽々越えてきた話｜山下義弘／ドケットストアの人
+  - Nyx UI
+  - ctrl/tinycolor and 40+ NPM Packages Compromised - StepSecurity
+  - 『ctrl/tinycolor and 40+ NPM Packages Compromised - StepSecurity』へのコメント
+  - リモートワークするなら「サボってると思われてる」を前提に動け｜すてぃお 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2025年09月17日分の9件の記事をまとめました。

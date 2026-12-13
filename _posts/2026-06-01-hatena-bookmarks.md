@@ -3,26 +3,17 @@ layout: post
 title: "はてなブックマーク 2026年06月01日 の記事まとめ (9件)"
 date: 2026-06-01 09:00:00 +0900
 permalink: /2026/06/01/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月01日分の9件の記事をまとめました。
-
-- https://x.com/nuits_jp/status/2061301815480905882?s=20
-
-- 楽しかったコーディングエージェントサブスク時代の終わり
-
-- ボトルネックの移動から見るソフトウェア開発の近未来
-
-- Intel、新PコアサーバーCPUと、480GBメモリ搭載GPU「Crescent Island」
-
-- 脱Microsoft/Googleを掲げるオフィスツール「Euro-Office」、6月9日にリリースへ／欧州の企業連合が立ち上げ、デジタル主権を取り戻す
-
-- Claude Codeをはじめて触るエンジニアのためのざっくり入門
-
-- https://pc.watch.impress.co.jp/docs/news/2113403.html
-
-- https://x.com/farstep_/status/2061282900679831620?s=20
-
-- つねなる光とともに公式サイト
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月01日分の9件の記事をまとめました。
+  - https://x.com/nuits_jp/status/2061301815480905882?s=20
+  - 楽しかったコーディングエージェントサブスク時代の終わり
+  - ボトルネックの移動から見るソフトウェア開発の近未来
+  - Intel、新PコアサーバーCPUと、480GBメモリ搭載GPU「Crescent Island」
+  - 脱Microsoft/Googleを掲げるオフィスツール「Euro-Office」、6月9日にリリースへ／欧州の企業連合が立ち上げ、デジタル主権を取り戻す
+  - Claude Codeをはじめて触るエンジニアのためのざっくり入門
+  - https://pc.watch.impress.co.jp/docs/news/2113403.html
+  - https://x.com/farstep_/status/2061282900679831620?s=20
+  - つねなる光とともに公式サイト 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年06月01日分の9件の記事をまとめました。

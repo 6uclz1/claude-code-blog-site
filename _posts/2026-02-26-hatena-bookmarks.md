@@ -3,18 +3,13 @@ layout: post
 title: "はてなブックマーク 2026年02月26日 の記事まとめ (5件)"
 date: 2026-02-27 08:25:09 +0900
 permalink: /2026/02/26/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年02月26日分の5件の記事をまとめました。
-
-- Claude CodeのOSS版 OpenCodeの内部挙動を理解する
-
-- WSL内で起動したClaude Codeの動作を高速化する簡単な設定
-
-- https://openai.com/index/harness-engineering/
-
-- Claude Code Flaws Allow Remote Code Execution and API Key Exfiltration
-
-- ChatGPT - ハーネスエンジニアリングの現状
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年02月26日分の5件の記事をまとめました。
+  - Claude CodeのOSS版 OpenCodeの内部挙動を理解する
+  - WSL内で起動したClaude Codeの動作を高速化する簡単な設定
+  - https://openai.com/index/harness-engineering/
+  - Claude Code Flaws Allow Remote Code Execution and API Key Exfiltration
+  - ChatGPT - ハーネスエンジニアリングの現状 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年02月26日分の5件の記事をまとめました。

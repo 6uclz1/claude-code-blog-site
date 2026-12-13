@@ -3,18 +3,13 @@ layout: post
 title: "はてなブックマーク 2026年05月26日 の記事まとめ (5件)"
 date: 2026-05-26 09:00:00 +0900
 permalink: /2026/05/26/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年05月26日分の5件の記事をまとめました。
-
-- ソフトウェアサプライチェーン診断 | GMO Flatt Security株式会社
-
-- Security Update Guide - Microsoft Security Response Center
-
-- 【GitHub Actions】actions/checkout には persist-credentials: false を設定するべき
-
-- AIで加速するプロダクトの変化を、開発チームの外に届ける仕組みづくり
-
-- feat: Phase 1 of `allowScripts` opt-in install-script policy by JamieMagee · Pull Request #9360 · npm/cli
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年05月26日分の5件の記事をまとめました。
+  - ソフトウェアサプライチェーン診断 | GMO Flatt Security株式会社
+  - Security Update Guide - Microsoft Security Response Center
+  - 【GitHub Actions】actions/checkout には persist-credentials: false を設定するべき
+  - AIで加速するプロダクトの変化を、開発チームの外に届ける仕組みづくり
+  - feat: Phase 1 of `allowScripts` opt-in install-script policy by JamieMagee · Pull Request #9360 · npm/cli 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年05月26日分の5件の記事をまとめました。

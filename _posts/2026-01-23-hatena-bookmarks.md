@@ -3,12 +3,10 @@ layout: post
 title: "はてなブックマーク 2026年01月23日 の記事まとめ (2件)"
 date: 2026-01-24 08:16:47 +0900
 permalink: /2026/01/23/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年01月23日分の2件の記事をまとめました。
-
-- Pencil – Design Mode for Cursor
-
-- https://x.com/nwiizo/status/2014589202424635520?s=20
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年01月23日分の2件の記事をまとめました。
+  - Pencil – Design Mode for Cursor
+  - https://x.com/nwiizo/status/2014589202424635520?s=20 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年01月23日分の2件の記事をまとめました。

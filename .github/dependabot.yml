@@ -33,3 +33,9 @@ updates:
         update-types:
           - minor
           - patch
+    ignore:
+      # TypeScript 7（ネイティブ版）は @astrojs/check の peer（^5 || ^6）を満たさず
+      # npm install が失敗する。@astrojs/check が 7 に対応したら外す
+      - dependency-name: typescript
+        update-types:
+          - version-update:semver-major

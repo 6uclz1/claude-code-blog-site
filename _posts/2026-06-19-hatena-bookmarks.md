@@ -3,20 +3,14 @@ layout: post
 title: "はてなブックマーク 2026年06月19日 の記事まとめ (6件)"
 date: 2026-06-19 09:00:00 +0900
 permalink: /2026/06/19/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月19日分の6件の記事をまとめました。
-
-- AI-DLC Workflows 2.0�のご紹介 / Intro of AI-DLC Workflows2.0
-
-- Preferred Networksが提供するAI面接サービス「タレスカAI面接」が「第15回 日本HRチャレンジ大賞」にて「人材サービス優秀賞（採用部門）」を受賞
-
-- 同じプロンプトを何度も書きたくないので、AIとのやりとりを棚卸しする仕組み作った - LayerX エンジニアブログ
-
-- Webサーバー「nginx」に3件の脆弱性、「CVSS 4.0」の基本値は最高で10点満点中「9.2」／v1.30.3/v1.31.2への更新を
-
-- gapに線をひきたい! gridとflexに罫線を入れられる新しいCSS - ICS MEDIA
-
-- Claude Code now supports artifacts | Claude
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月19日分の6件の記事をまとめました。
+  - AI-DLC Workflows 2.0�のご紹介 / Intro of AI-DLC Workflows2.0
+  - Preferred Networksが提供するAI面接サービス「タレスカAI面接」が「第15回 日本HRチャレンジ大賞」にて「人材サービス優秀賞（採用部門）」を受賞
+  - 同じプロンプトを何度も書きたくないので、AIとのやりとりを棚卸しする仕組み作った - LayerX エンジニアブログ
+  - Webサーバー「nginx」に3件の脆弱性、「CVSS 4.0」の基本値は最高で10点満点中「9.2」／v1.30.3/v1.31.2への更新を
+  - gapに線をひきたい! gridとflexに罫線を入れられる新しいCSS - ICS MEDIA
+  - Claude Code now supports artifacts | Claude 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年06月19日分の6件の記事をまとめました。

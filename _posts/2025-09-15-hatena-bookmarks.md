@@ -3,24 +3,16 @@ layout: post
 title: "はてなブックマーク 2025年09月15日 の記事まとめ (8件)"
 date: 2025-09-16 08:13:53 +0900
 permalink: /2025/09/15/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2025年09月15日分の8件の記事をまとめました。
-
-- ghtkn でローカル開発用に GitHub Access Token をセキュアに生成して PAT から卒業する
-
-- GitHub - sam-goodwin/alchemy: Infrastructure as TypeScript
-
-- GitHub - cisco-open/network-sketcher: Network Sketcher generates network configuration diagrams in PowerPoint and manages configuration information in Excel. Additionally, exporting a AI ​​context can be used to generate config files using LLM.
-
-- Amazon S3 Vectors をベクトルストアにした Amazon Bedrock Knowledge Bases のノーコード RAG 構築をゼロから解説 | DevelopersIO
-
-- Spec KitのタスクリストをVibe Kanbanでカンバン管理する
-
-- 問題を再定義すると解法は変わる『ライト、ついてますか』
-
-- GitHub、仕様駆動開発のワークフローを生成AIで実現するオープンソース「Spec Kit」を公開
-
-- GitHub - ycd/dstp: 🧪 Run common networking tests against any site.
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2025年09月15日分の8件の記事をまとめました。
+  - ghtkn でローカル開発用に GitHub Access Token をセキュアに生成して PAT から卒業する
+  - GitHub - sam-goodwin/alchemy: Infrastructure as TypeScript
+  - GitHub - cisco-open/network-sketcher: Network Sketcher generates network configuration diagrams in PowerPoint and manages configuration information in Excel. Additionally, exporting a AI ​​context can be used to generate config files using LLM.
+  - Amazon S3 Vectors をベクトルストアにした Amazon Bedrock Knowledge Bases のノーコード RAG 構築をゼロから解説 | DevelopersIO
+  - Spec KitのタスクリストをVibe Kanbanでカンバン管理する
+  - 問題を再定義すると解法は変わる『ライト、ついてますか』
+  - GitHub、仕様駆動開発のワークフローを生成AIで実現するオープンソース「Spec Kit」を公開
+  - GitHub - ycd/dstp: 🧪 Run common networking tests against any site. 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2025年09月15日分の8件の記事をまとめました。

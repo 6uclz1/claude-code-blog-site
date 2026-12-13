@@ -3,28 +3,18 @@ layout: post
 title: "はてなブックマーク 2025年09月06日 の記事まとめ (10件)"
 date: 2025-09-07 08:13:53 +0900
 permalink: /2025/09/06/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2025年09月06日分の10件の記事をまとめました。
-
-- GitHub - siteboon/claudecodeui: Use Claude Code on mobile and web with Claude Code UI. Claude Code UI free open source webui/GUI that helps you manage your Claude Code session and projects remotely
-
-- Agile and Iterative Development: Lessons from 20 Years of Ninja-style Testing
-
-- LiquidAI/LFM2-350M-ENJP-MT · Hugging Face
-
-- IHI、衛星網構築で英2社と提携　安保協力も視野に - 日本経済新聞
-
-- 生成AIなんでも展示会 Vol.4｜IT勉強会・イベントならTECH PLAY［テックプレイ］
-
-- Claude Codeを用いて仕様書の自動更新の仕組みを構築した話
-
-- MCPの認証と認可 - MCP Meetup Tokyo 2025
-
-- 複雑な課題を切り抜ける：PayPayポイントシステム移行への道のり
-
-- TypeScriptファーストなコーディングAIエージェントのベンチマーク「ts-bench」を公開しました
-
-- https://peatix.com/event/4540362/view
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2025年09月06日分の10件の記事をまとめました。
+  - GitHub - siteboon/claudecodeui: Use Claude Code on mobile and web with Claude Code UI. Claude Code UI free open source webui/GUI that helps you manage your Claude Code session and projects remotely
+  - Agile and Iterative Development: Lessons from 20 Years of Ninja-style Testing
+  - LiquidAI/LFM2-350M-ENJP-MT · Hugging Face
+  - IHI、衛星網構築で英2社と提携　安保協力も視野に - 日本経済新聞
+  - 生成AIなんでも展示会 Vol.4｜IT勉強会・イベントならTECH PLAY［テックプレイ］
+  - Claude Codeを用いて仕様書の自動更新の仕組みを構築した話
+  - MCPの認証と認可 - MCP Meetup Tokyo 2025
+  - 複雑な課題を切り抜ける：PayPayポイントシステム移行への道のり
+  - TypeScriptファーストなコーディングAIエージェントのベンチマーク「ts-bench」を公開しました
+  - https://peatix.com/event/4540362/view 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2025年09月06日分の10件の記事をまとめました。

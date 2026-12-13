@@ -3,16 +3,12 @@ layout: post
 title: "はてなブックマーク 2026年04月22日 の記事まとめ (4件)"
 date: 2026-04-23 08:41:20 +0900
 permalink: /2026/04/22/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年04月22日分の4件の記事をまとめました。
-
-- 実践ハーネスエンジニアリング：TAKTで実現するAIエージェント制御 / Practical Harness Engineering: AI Agent Control Enabled by TAKT
-
-- ハーネスエンジニアリングにどう向き合うか 〜ルールファイルを超えて開発プロセスを設計する〜 / How to approach harness engineering
-
-- 目的ファーストのハーネス設計 ~ハーネスの変更容易性を高めるための優先順位~
-
-- ハーネスエンジニアリングの概要と設計思想
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年04月22日分の4件の記事をまとめました。
+  - 実践ハーネスエンジニアリング：TAKTで実現するAIエージェント制御 / Practical Harness Engineering: AI Agent Control Enabled by TAKT
+  - ハーネスエンジニアリングにどう向き合うか 〜ルールファイルを超えて開発プロセスを設計する〜 / How to approach harness engineering
+  - 目的ファーストのハーネス設計 ~ハーネスの変更容易性を高めるための優先順位~
+  - ハーネスエンジニアリングの概要と設計思想 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年04月22日分の4件の記事をまとめました。

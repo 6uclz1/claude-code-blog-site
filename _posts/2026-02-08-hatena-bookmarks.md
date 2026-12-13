@@ -3,18 +3,13 @@ layout: post
 title: "はてなブックマーク 2026年02月08日 の記事まとめ (5件)"
 date: 2026-02-09 08:25:04 +0900
 permalink: /2026/02/08/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年02月08日分の5件の記事をまとめました。
-
-- Typeless | AI Voice Dictation That's Actually Intelligent
-
-- Codex Appのいい感じの使い方
-
-- AIでSaaSは死なないし、業務システムをAIで内製化してはいけない｜Real SmartHR リアスマ
-
-- GitHub - stablyai/agent-slack: Slack automation CLI for AI agents
-
-- Claude Opus4.6はどのようにPPTXを生成しているか
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年02月08日分の5件の記事をまとめました。
+  - Typeless | AI Voice Dictation That's Actually Intelligent
+  - Codex Appのいい感じの使い方
+  - AIでSaaSは死なないし、業務システムをAIで内製化してはいけない｜Real SmartHR リアスマ
+  - GitHub - stablyai/agent-slack: Slack automation CLI for AI agents
+  - Claude Opus4.6はどのようにPPTXを生成しているか 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年02月08日分の5件の記事をまとめました。

@@ -3,16 +3,12 @@ layout: post
 title: "はてなブックマーク 2025年09月30日 の記事まとめ (4件)"
 date: 2025-10-01 08:13:30 +0900
 permalink: /2025/09/30/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2025年09月30日分の4件の記事をまとめました。
-
-- H3とイプシロンSロケットの開発難航をJAXAが報告
-
-- 【新卒研修資料】LLM・生成AI研修 / Large Language Model・Generative AI
-
-- GPUなしローカルでも高速・高精度なOCRができるOnnxOCRが凄い
-
-- 限りなく透明に近いおぢ - megamouthの葬列
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2025年09月30日分の4件の記事をまとめました。
+  - H3とイプシロンSロケットの開発難航をJAXAが報告
+  - 【新卒研修資料】LLM・生成AI研修 / Large Language Model・Generative AI
+  - GPUなしローカルでも高速・高精度なOCRができるOnnxOCRが凄い
+  - 限りなく透明に近いおぢ - megamouthの葬列 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2025年09月30日分の4件の記事をまとめました。

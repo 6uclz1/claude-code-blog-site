@@ -3,16 +3,12 @@ layout: post
 title: "はてなブックマーク 2026年05月20日 の記事まとめ (4件)"
 date: 2026-05-20 09:00:00 +0900
 permalink: /2026/05/20/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年05月20日分の4件の記事をまとめました。
-
-- https://x.com/sebastienlorber/status/2057033638827483236?s=20
-
-- M5Stack版StackChan：ローカルAI化する：失敗しながら分かった Windows 11 + LM Studio + xiaozhi-esp32-server 構築手順｜A-Uta
-
-- Manage extensions in enterprise environments
-
-- Mini Shai-Hulud Hits AntV: 300+ Malicious npm Packages Published via Compromised Maintainer Account | Snyk
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年05月20日分の4件の記事をまとめました。
+  - https://x.com/sebastienlorber/status/2057033638827483236?s=20
+  - M5Stack版StackChan：ローカルAI化する：失敗しながら分かった Windows 11 + LM Studio + xiaozhi-esp32-server 構築手順｜A-Uta
+  - Manage extensions in enterprise environments
+  - Mini Shai-Hulud Hits AntV: 300+ Malicious npm Packages Published via Compromised Maintainer Account | Snyk 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年05月20日分の4件の記事をまとめました。

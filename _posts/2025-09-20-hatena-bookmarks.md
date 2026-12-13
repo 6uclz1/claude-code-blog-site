@@ -3,24 +3,16 @@ layout: post
 title: "はてなブックマーク 2025年09月20日 の記事まとめ (8件)"
 date: 2025-09-21 08:14:14 +0900
 permalink: /2025/09/20/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2025年09月20日分の8件の記事をまとめました。
-
-- Dev Container CLI
-
-- re:Invent2025 事前勉強会 (有志で開催) (2025/10/29 18:30〜)
-
-- PRODUCT HISTORY CONFERENCE 2025｜YOUTRUST
-
-- どこからでもデータとチャット: Google の新しい Conversational Analytics API | Google Cloud 公式ブログ
-
-- Web Interface Guidelines
-
-- 最近の人類のレビュー疲れ | Democratizing Data
-
-- macOS Tahoe 26 MDMアップデートやめるってよ
-
-- サプライチェーン攻撃への防御策 | blog.jxck.io
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2025年09月20日分の8件の記事をまとめました。
+  - Dev Container CLI
+  - re:Invent2025 事前勉強会 (有志で開催) (2025/10/29 18:30〜)
+  - PRODUCT HISTORY CONFERENCE 2025｜YOUTRUST
+  - どこからでもデータとチャット: Google の新しい Conversational Analytics API | Google Cloud 公式ブログ
+  - Web Interface Guidelines
+  - 最近の人類のレビュー疲れ | Democratizing Data
+  - macOS Tahoe 26 MDMアップデートやめるってよ
+  - サプライチェーン攻撃への防御策 | blog.jxck.io 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2025年09月20日分の8件の記事をまとめました。

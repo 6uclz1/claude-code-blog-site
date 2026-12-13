@@ -3,22 +3,15 @@ layout: post
 title: "はてなブックマーク 2025年12月25日 の記事まとめ (7件)"
 date: 2025-12-26 08:16:16 +0900
 permalink: /2025/12/25/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2025年12月25日分の7件の記事をまとめました。
-
-- 仕様書を渡すとテスト観点を抽出してテストケースまで生成する上に使うほど賢くなったらいいなぁ...なAIエージェントをつくったよ - LIFULL Creators Blog
-
-- 斧を研ぎたいのに木が無限に湧く森で｜チャンタマ
-
-- JetBrains、次世代開発環境「Fleet」の開発を断念、「IntelliJ IDEA」に一本化／リリースと配信はすでに終了
-
-- LLM・LLM活用 - Qiita Advent Calendar 2025 - Qiita
-
-- 三菱重工系、米国での電話サポートにAI　オペレーターへ回答案提示 - 日本経済新聞
-
-- 69社のAI駆動開発ツール 導入・活用方法 まとめ - Findy Tools
-
-- AI時代のDependabot対応。手動からDevin、そしてClaude Code Actionへ - Findy Tech Blog
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2025年12月25日分の7件の記事をまとめました。
+  - 仕様書を渡すとテスト観点を抽出してテストケースまで生成する上に使うほど賢くなったらいいなぁ...なAIエージェントをつくったよ - LIFULL Creators Blog
+  - 斧を研ぎたいのに木が無限に湧く森で｜チャンタマ
+  - JetBrains、次世代開発環境「Fleet」の開発を断念、「IntelliJ IDEA」に一本化／リリースと配信はすでに終了
+  - LLM・LLM活用 - Qiita Advent Calendar 2025 - Qiita
+  - 三菱重工系、米国での電話サポートにAI　オペレーターへ回答案提示 - 日本経済新聞
+  - 69社のAI駆動開発ツール 導入・活用方法 まとめ - Findy Tools
+  - AI時代のDependabot対応。手動からDevin、そしてClaude Code Actionへ - Findy Tech Blog 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2025年12月25日分の7件の記事をまとめました。

@@ -3,24 +3,16 @@ layout: post
 title: "はてなブックマーク 2026年07月14日 の記事まとめ (8件)"
 date: 2026-07-15 08:46:28 +0900
 permalink: /2026/07/14/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年07月14日分の8件の記事をまとめました。
-
-- GitHub Actions runnerの運用から見るニンテンドーシステムズのチーム体制 | プロジェクト事例 | ニンテンドーシステムズ株式会社 - Nintendo Systems Co., Ltd.
-
-- Next.js Security Release and Our Next Patch Release
-
-- AsyncAPI ソフトウェアサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog
-
-- AI時代のObservability設計 - PIIとAIの検索性を両立させ、自動修復する（実践編）
-
-- AI駆動開発_ワークフロー設計
-
-- DevOpsとは何だったのか
-
-- 仕様駆動開発への期待と誤解　～「仕様」とは、結局何なのか～
-
-- NVIDIAと三菱重工、AIデータセンターで提携　次世代冷却技術で - 日本経済新聞
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年07月14日分の8件の記事をまとめました。
+  - GitHub Actions runnerの運用から見るニンテンドーシステムズのチーム体制 | プロジェクト事例 | ニンテンドーシステムズ株式会社 - Nintendo Systems Co., Ltd.
+  - Next.js Security Release and Our Next Patch Release
+  - AsyncAPI ソフトウェアサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog
+  - AI時代のObservability設計 - PIIとAIの検索性を両立させ、自動修復する（実践編）
+  - AI駆動開発_ワークフロー設計
+  - DevOpsとは何だったのか
+  - 仕様駆動開発への期待と誤解　～「仕様」とは、結局何なのか～
+  - NVIDIAと三菱重工、AIデータセンターで提携　次世代冷却技術で - 日本経済新聞 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年07月14日分の8件の記事をまとめました。

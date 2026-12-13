@@ -3,22 +3,15 @@ layout: post
 title: "はてなブックマーク 2026年07月02日 の記事まとめ (7件)"
 date: 2026-07-02 09:00:00 +0900
 permalink: /2026/07/02/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年07月02日分の7件の記事をまとめました。
-
-- 【速報】Claude Sonnet 5のReact習熟度はOpus 4.8に匹敵
-
-- Devin Fusion
-
-- 電通Gが電通総研を株式非公開に　富士通など2000億円規模の出資検討 - 日本経済新聞
-
-- Prompting best practices
-
-- https://x.com/mizchi/status/2072613340103483402?s=20
-
-- Prompting Claude Fable 5
-
-- GMO代表・熊谷正寿「2カ月で10万行コード書いた」トップ自ら“使ってなんぼ”を地で行く理由 - エンジニアtype | 転職type
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年07月02日分の7件の記事をまとめました。
+  - 【速報】Claude Sonnet 5のReact習熟度はOpus 4.8に匹敵
+  - Devin Fusion
+  - 電通Gが電通総研を株式非公開に　富士通など2000億円規模の出資検討 - 日本経済新聞
+  - Prompting best practices
+  - https://x.com/mizchi/status/2072613340103483402?s=20
+  - Prompting Claude Fable 5
+  - GMO代表・熊谷正寿「2カ月で10万行コード書いた」トップ自ら“使ってなんぼ”を地で行く理由 - エンジニアtype | 転職type 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年07月02日分の7件の記事をまとめました。

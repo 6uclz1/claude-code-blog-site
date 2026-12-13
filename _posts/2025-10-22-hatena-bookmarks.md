@@ -3,14 +3,11 @@ layout: post
 title: "はてなブックマーク 2025年10月22日 の記事まとめ (3件)"
 date: 2025-10-23 08:12:50 +0900
 permalink: /2025/10/22/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2025年10月22日分の3件の記事をまとめました。
-
-- Updog by Datadog | Check for issues and outages
-
-- Next.js 16
-
-- ２００円ビンゴマシーン
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2025年10月22日分の3件の記事をまとめました。
+  - Updog by Datadog | Check for issues and outages
+  - Next.js 16
+  - ２００円ビンゴマシーン 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2025年10月22日分の3件の記事をまとめました。

@@ -3,12 +3,10 @@ layout: post
 title: "はてなブックマーク 2026年06月17日 の記事まとめ (2件)"
 date: 2026-06-17 09:00:00 +0900
 permalink: /2026/06/17/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月17日分の2件の記事をまとめました。
-
-- PRごとに検証環境が立ち上がる仕組みをTerraform × GitHub Actionsで作った話 - エムスリーテックブログ
-
-- japanese-tech-writing/SKILL
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月17日分の2件の記事をまとめました。
+  - PRごとに検証環境が立ち上がる仕組みをTerraform × GitHub Actionsで作った話 - エムスリーテックブログ
+  - japanese-tech-writing/SKILL 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年06月17日分の2件の記事をまとめました。

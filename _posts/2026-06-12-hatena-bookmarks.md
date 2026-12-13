@@ -3,14 +3,11 @@ layout: post
 title: "はてなブックマーク 2026年06月12日 の記事まとめ (3件)"
 date: 2026-06-12 09:00:00 +0900
 permalink: /2026/06/12/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月12日分の3件の記事をまとめました。
-
-- AIエージェント時代の権限管理が、いまアツい - LayerX エンジニアブログ
-
-- Amazon.co.jp: ゼロから作るDeep Learning ❻ ―LLM編: 斎藤康毅: 本
-
-- Software Is Made Between Commits - Zed Blog
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月12日分の3件の記事をまとめました。
+  - AIエージェント時代の権限管理が、いまアツい - LayerX エンジニアブログ
+  - Amazon.co.jp: ゼロから作るDeep Learning ❻ ―LLM編: 斎藤康毅: 本
+  - Software Is Made Between Commits - Zed Blog 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年06月12日分の3件の記事をまとめました。

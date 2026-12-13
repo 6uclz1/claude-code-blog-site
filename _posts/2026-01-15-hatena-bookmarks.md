@@ -3,24 +3,16 @@ layout: post
 title: "はてなブックマーク 2026年01月15日 の記事まとめ (8件)"
 date: 2026-01-16 08:17:11 +0900
 permalink: /2026/01/15/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年01月15日分の8件の記事をまとめました。
-
-- crater/browser at main · mizchi/crater
-
-- GitHub - skanehira/version-lsp: A Language Server Protocol (LSP) implementation that provides version checking diagnostics for package dependency files.
-
-- AIコーディングエージェント時代になぜ私は dotfiles を育てるのか – uma-chan’s page
-
-- 好きなdotfiles発表ドラゴン | ドクセル
-
-- LLMによる「非定型見積書の明細抽出タスク」の精度を約80%→約95%に改善した話 - LayerX エンジニアブログ
-
-- GitHub - cosinusalpha/webctl: Browser automation via CLI — for humans and agents
-
-- 開発環境現状確認 2026 - k0kubun's blog
-
-- GitHub - nyanko3141592/ccperm: A TUI viewer/editor for Claude Code permission settings
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年01月15日分の8件の記事をまとめました。
+  - crater/browser at main · mizchi/crater
+  - GitHub - skanehira/version-lsp: A Language Server Protocol (LSP) implementation that provides version checking diagnostics for package dependency files.
+  - AIコーディングエージェント時代になぜ私は dotfiles を育てるのか – uma-chan’s page
+  - 好きなdotfiles発表ドラゴン | ドクセル
+  - LLMによる「非定型見積書の明細抽出タスク」の精度を約80%→約95%に改善した話 - LayerX エンジニアブログ
+  - GitHub - cosinusalpha/webctl: Browser automation via CLI — for humans and agents
+  - 開発環境現状確認 2026 - k0kubun's blog
+  - GitHub - nyanko3141592/ccperm: A TUI viewer/editor for Claude Code permission settings 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年01月15日分の8件の記事をまとめました。

@@ -3,20 +3,14 @@ layout: post
 title: "はてなブックマーク 2026年06月13日 の記事まとめ (6件)"
 date: 2026-06-13 09:00:00 +0900
 permalink: /2026/06/13/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月13日分の6件の記事をまとめました。
-
-- DatadogとAWSが同じ日に出した“Opsエージェント”は、何を奪い合っているのか
-
-- https://x.com/i/trending/2065697825258955006
-
-- late.sh
-
-- 厚労省、Teamsチャット2年10カ月分が消失　東芝が作業ミス　一部は復元困難
-
-- Re: AUR REPORT THREAD - Aur-general - lists.archlinux.org
-
-- 400+ AUR Packages Compromised with Infostealer and Rootkit
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月13日分の6件の記事をまとめました。
+  - DatadogとAWSが同じ日に出した“Opsエージェント”は、何を奪い合っているのか
+  - https://x.com/i/trending/2065697825258955006
+  - late.sh
+  - 厚労省、Teamsチャット2年10カ月分が消失　東芝が作業ミス　一部は復元困難
+  - Re: AUR REPORT THREAD - Aur-general - lists.archlinux.org
+  - 400+ AUR Packages Compromised with Infostealer and Rootkit 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年06月13日分の6件の記事をまとめました。

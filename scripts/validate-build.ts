@@ -161,13 +161,9 @@ export async function checkFeed(
 
   const xml = await readFile(feedPath, 'utf-8');
   // パーサは壊れたXMLでも黙って読み進めてしまうため、先に構文を検査する
-  // （閉じタグの欠落などは例外で返ってくる）
+  // （fast-xml-validator 1.4.3 以降は閉じタグの欠落などを ValidationError で投げる）
   try {
-    const validity = SyntaxValidator.validate(xml);
-    if (validity !== true) {
-      errors.push(`feed.xml がXMLとして壊れている: ${validity.err.msg}`);
-      return;
-    }
+    SyntaxValidator.validate(xml);
   } catch (error) {
     errors.push(`feed.xml がXMLとして壊れている: ${describeError(error)}`);
     return;

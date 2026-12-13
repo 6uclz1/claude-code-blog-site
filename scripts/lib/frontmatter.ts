@@ -5,8 +5,9 @@
  * その記事が消える。手で組み立てず必ず YAML シリアライザを通す。
  */
 
-// Astro の front matter パーサ（js-yaml）と同じ実装を使う。
-// ライブラリが違うと「書けたのに Astro が読めない」ずれが起きうる
+// 書き出しは js-yaml。Astro 7.4 以降は front matter を yaml パッケージで読むため
+// ライブラリは一致しない — 「書けたのに Astro が読めない」ずれは
+// tests/posts-integrity.test.ts が Astro 本体のパーサ（astro/markdown）で全記事を読んで止める
 import { dump } from 'js-yaml';
 
 /** `---` で囲まれた front matter。本文との境目を取り出すために使う */

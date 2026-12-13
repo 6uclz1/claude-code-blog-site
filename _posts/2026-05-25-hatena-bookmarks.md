@@ -3,16 +3,12 @@ layout: post
 title: "はてなブックマーク 2026年05月25日 の記事まとめ (4件)"
 date: 2026-05-25 09:00:00 +0900
 permalink: /2026/05/25/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年05月25日分の4件の記事をまとめました。
-
-- 「願えば叶う」採用サイトを作った｜hashiyaman
-
-- LinuxでAIコーディングエージェントを安全に使うためのFirejail設定
-
-- 今日(06/23)の引用ツイートで「黒魔術というより、GoogleがHttpOnly CookieとlocalStorageがXSS耐性という点では大差ないということを分かっていたから、という気がしますね。」と仰っていますが、大差ないというのは何故でしょうか？ LocalStorageはJSから読み取れるので、大きな差があると思ってました | mond
-
-- Your Docker Image Is 1.2GB. Here Is How To Get It Under 80MB.
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年05月25日分の4件の記事をまとめました。
+  - 「願えば叶う」採用サイトを作った｜hashiyaman
+  - LinuxでAIコーディングエージェントを安全に使うためのFirejail設定
+  - 今日(06/23)の引用ツイートで「黒魔術というより、GoogleがHttpOnly CookieとlocalStorageがXSS耐性という点では大差ないということを分かっていたから、という気がしますね。」と仰っていますが、大差ないというのは何故でしょうか？ LocalStorageはJSから読み取れるので、大きな差があると思ってました | mond
+  - Your Docker Image Is 1.2GB. Here Is How To Get It Under 80MB. 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年05月25日分の4件の記事をまとめました。

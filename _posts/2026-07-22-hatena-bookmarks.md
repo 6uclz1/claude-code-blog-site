@@ -3,24 +3,16 @@ layout: post
 title: "はてなブックマーク 2026年07月22日 の記事まとめ (8件)"
 date: 2026-07-23 08:58:36 +0900
 permalink: /2026/07/22/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年07月22日分の8件の記事をまとめました。
-
-- tokioからフルスタックWebフレームワークtopcoatが出た
-
-- vinext — The Next.js API surface, reimplemented on Vite
-
-- tldraw offline
-
-- https://x.com/claudeai/status/2079595988998554047?s=20
-
-- 遂に実機プレイPV公開！｜RedChan
-
-- Paseo – Run Claude Code, Codex, Copilot, OpenCode from anywhere
-
-- vinext - The Next.js API surface, reimplemented on Vite
-
-- ループエンジニアリングの次は本当に「グラフ」なのか考えてみた
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年07月22日分の8件の記事をまとめました。
+  - tokioからフルスタックWebフレームワークtopcoatが出た
+  - vinext — The Next.js API surface, reimplemented on Vite
+  - tldraw offline
+  - https://x.com/claudeai/status/2079595988998554047?s=20
+  - 遂に実機プレイPV公開！｜RedChan
+  - Paseo – Run Claude Code, Codex, Copilot, OpenCode from anywhere
+  - vinext - The Next.js API surface, reimplemented on Vite
+  - ループエンジニアリングの次は本当に「グラフ」なのか考えてみた 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年07月22日分の8件の記事をまとめました。

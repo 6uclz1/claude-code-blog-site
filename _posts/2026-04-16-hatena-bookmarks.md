@@ -3,18 +3,13 @@ layout: post
 title: "はてなブックマーク 2026年04月16日 の記事まとめ (5件)"
 date: 2026-04-17 08:36:07 +0900
 permalink: /2026/04/16/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年04月16日分の5件の記事をまとめました。
-
-- PRを出すだけでスクショ付き動作確認レポートが自動生成される仕組みを作る（Claude × Playwright）
-
-- Notion | Where teams and agents work together
-
-- GitHub - vercel-labs/wterm: A terminal emulator for the web
-
-- Hardening GitHub Actions: Lessons from Recent Attacks | Wiz Blog
-
-- GitHub - microsoft/apm: Agent Package Manager
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年04月16日分の5件の記事をまとめました。
+  - PRを出すだけでスクショ付き動作確認レポートが自動生成される仕組みを作る（Claude × Playwright）
+  - Notion | Where teams and agents work together
+  - GitHub - vercel-labs/wterm: A terminal emulator for the web
+  - Hardening GitHub Actions: Lessons from Recent Attacks | Wiz Blog
+  - GitHub - microsoft/apm: Agent Package Manager 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年04月16日分の5件の記事をまとめました。

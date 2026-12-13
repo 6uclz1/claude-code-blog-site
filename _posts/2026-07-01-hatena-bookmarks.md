@@ -3,20 +3,14 @@ layout: post
 title: "はてなブックマーク 2026年07月01日 の記事まとめ (6件)"
 date: 2026-07-01 09:00:00 +0900
 permalink: /2026/07/01/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年07月01日分の6件の記事をまとめました。
-
-- 全自治体にUSB一斉調査　総務省、自衛隊のウイルス感染製品使用受け - 日本経済新聞
-
-- 川崎重工が2000億円調達　公募増資など、フィジカルAIへ積極投資 - 日本経済新聞
-
-- herdr — tmux for agents
-
-- Redeploying Claude Fable 5
-
-- https://x.com/awswhatsnew_jp/status/2072007468159496506?s=20
-
-- Run any Dockerfile on Vercel
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年07月01日分の6件の記事をまとめました。
+  - 全自治体にUSB一斉調査　総務省、自衛隊のウイルス感染製品使用受け - 日本経済新聞
+  - 川崎重工が2000億円調達　公募増資など、フィジカルAIへ積極投資 - 日本経済新聞
+  - herdr — tmux for agents
+  - Redeploying Claude Fable 5
+  - https://x.com/awswhatsnew_jp/status/2072007468159496506?s=20
+  - Run any Dockerfile on Vercel 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年07月01日分の6件の記事をまとめました。

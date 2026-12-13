@@ -3,18 +3,13 @@ layout: post
 title: "はてなブックマーク 2026年06月10日 の記事まとめ (5件)"
 date: 2026-06-10 09:00:00 +0900
 permalink: /2026/06/10/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月10日分の5件の記事をまとめました。
-
-- 防衛装備庁、自爆型ドローンに対抗する「迎撃ドローン」を公募　8月下旬にも量産契約へ
-
-- Claude Fable 5 のプロンプティング
-
-- AI駆動開発を2コマンドで組織標準に ── Claude Code × Codexで設計からテストまで - ZOZO TECH BLOG
-
-- GitHub - NVIDIA/SkillSpector: Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, and security risks.
-
-- Data retention practices for Mythos-class models | Claude Help Center
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月10日分の5件の記事をまとめました。
+  - 防衛装備庁、自爆型ドローンに対抗する「迎撃ドローン」を公募　8月下旬にも量産契約へ
+  - Claude Fable 5 のプロンプティング
+  - AI駆動開発を2コマンドで組織標準に ── Claude Code × Codexで設計からテストまで - ZOZO TECH BLOG
+  - GitHub - NVIDIA/SkillSpector: Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, and security risks.
+  - Data retention practices for Mythos-class models | Claude Help Center 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年06月10日分の5件の記事をまとめました。

@@ -3,20 +3,15 @@ layout: post
 title: "はてなブックマーク記事まとめ - 2025年06月23日"
 date: 2025-06-23 09:00:00 +0900
 permalink: /2025/06/23/bookmark-summary/
-excerpt: "これらの記事は、Reactの最新技術や開発ツール、AIエージェントの効率的な活用法、そして企業における「捨てる会議」を通じた非効率の排除といった多様な側面から、IT分野における「効率化」と「変化への適応」という共通のテーマを扱っています。
+excerpt: |
+  これらの記事は、Reactの最新技術や開発ツール、AIエージェントの効率的な活用法、そして企業における「捨てる会議」を通じた非効率の排除といった多様な側面から、IT分野における「効率化」と「変化への適応」という共通のテーマを扱っています。
+  - [来たるべき 8.0 に備えて React 19 新機能と React Router 固有機能の取捨選択とすり合わせを考える](https://speakerdeck.com/oukayuka/lai-tarubeki-8-dot-0-nibei-ete-react-19-xin-ji-neng-to-react-router-gu-you-ji-neng-noqu-she-xuan-ze-tosurihe-wasewokao-eru)
 
-- [来たるべき 8.0 に備えて React 19 新機能と React Router 固有機能の取捨選択とすり合わせを考える](https://speakerdeck.com/oukayuka/lai-tarubeki-8-dot-0-nibei-ete-react-19-xin-ji-neng-to-react-router-gu-you-ji-neng-noqu-she-xuan-ze-tosurihe-wasewokao-eru)
+  - [Claude Code 逆引きコマンド事典](https://zenn.dev/ml_bear/articles/84e92429698177)
 
+  - [藤田晋『「捨てる会議」で捨てたもの』](https://ameblo.jp/shibuya/entry-12037994877.html)
 
-- [Claude Code 逆引きコマンド事典](https://zenn.dev/ml_bear/articles/84e92429698177)
-
-
-- [藤田晋『「捨てる会議」で捨てたもの』](https://ameblo.jp/shibuya/entry-12037994877.html)
-
-
-- [Ink を使って CLI アプリを React で書く](https://azukiazusa.dev/blog/ink-cli-app/)
-
-"
+  - [Ink を使って CLI アプリを React で書く](https://azukiazusa.dev/blog/ink-cli-app/)
 ---
 昨日のはてなブックマークから気になった記事をAIで要約してお届けします。
 

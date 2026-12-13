@@ -3,32 +3,20 @@ layout: post
 title: "はてなブックマーク 2026年01月14日 の記事まとめ (12件)"
 date: 2026-01-15 08:16:32 +0900
 permalink: /2026/01/14/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年01月14日分の12件の記事をまとめました。
-
-- 開発環境現状確認2026 - 5.1さらうどん
-
-- GitHub Copilot を極める会
-
-- 『Claude Code Customization Guide: Rules vs Skills vs Subagents vs MCPs』へのコメント
-
-- Fresh - The Terminal Text Editor
-
-- GitHub - alexpasmantier/television: A cross-platform, fast and extensible general purpose fuzzy finder 📺
-
-- GitHub - jesseduffield/lazydocker: The lazier way to manage everything docker
-
-- GitHub - charmbracelet/vhs: Your CLI home video recorder 📼
-
-- CLAUDE.md や AGENTS.md のベストプラクティスな書き方 - izanami
-
-- WSLからWindowsへ通知を送る - notebook
-
-- GitHub - achristmascarl/rainfrog: 🐸 a database tool for the terminal
-
-- GitHub - dlvhdr/gh-dash: A beautiful CLI dashboard for GitHub 🚀
-
-- GitHubの通知を制するものは仕事を制す - ROUTE06 Tech Blog
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年01月14日分の12件の記事をまとめました。
+  - 開発環境現状確認2026 - 5.1さらうどん
+  - GitHub Copilot を極める会
+  - 『Claude Code Customization Guide: Rules vs Skills vs Subagents vs MCPs』へのコメント
+  - Fresh - The Terminal Text Editor
+  - GitHub - alexpasmantier/television: A cross-platform, fast and extensible general purpose fuzzy finder 📺
+  - GitHub - jesseduffield/lazydocker: The lazier way to manage everything docker
+  - GitHub - charmbracelet/vhs: Your CLI home video recorder 📼
+  - CLAUDE.md や AGENTS.md のベストプラクティスな書き方 - izanami
+  - WSLからWindowsへ通知を送る - notebook
+  - GitHub - achristmascarl/rainfrog: 🐸 a database tool for the terminal
+  - GitHub - dlvhdr/gh-dash: A beautiful CLI dashboard for GitHub 🚀
+  - GitHubの通知を制するものは仕事を制す - ROUTE06 Tech Blog 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年01月14日分の12件の記事をまとめました。

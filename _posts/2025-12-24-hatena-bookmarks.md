@@ -3,18 +3,13 @@ layout: post
 title: "はてなブックマーク 2025年12月24日 の記事まとめ (5件)"
 date: 2025-12-25 08:15:51 +0900
 permalink: /2025/12/24/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2025年12月24日分の5件の記事をまとめました。
-
-- 論理削除という技術的負債、それでも僕たちは使い続ける - じゃあ、おうちで学べる
-
-- Claude CodeからPull Requestのレビュー操作を便利に行うClaude Skillsを作った - $shibayu36->blog;
-
-- 新しいデザインシステム・コンポーネント管理のかたち「shadcn/ui registry」
-
-- The AI workspace that works for you. | Notion
-
-- AI活用100本ノック（DeNA）
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2025年12月24日分の5件の記事をまとめました。
+  - 論理削除という技術的負債、それでも僕たちは使い続ける - じゃあ、おうちで学べる
+  - Claude CodeからPull Requestのレビュー操作を便利に行うClaude Skillsを作った - $shibayu36->blog;
+  - 新しいデザインシステム・コンポーネント管理のかたち「shadcn/ui registry」
+  - The AI workspace that works for you. | Notion
+  - AI活用100本ノック（DeNA） 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2025年12月24日分の5件の記事をまとめました。

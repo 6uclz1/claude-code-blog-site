@@ -169,7 +169,8 @@ docker compose run --rm scripts npm test
     `runIfMain()` でテストからの import 時は main を動かさない — 全スクリプトが使う）,
     `atom.ts`（このサイトの feed.xml を読む。公開前ゲートと異常検知が共用）, `sleep.ts`,
     `date.ts`（JST固定オフセットの暦日）, `frontmatter.ts`
-    （front matter の生成／分割。Astro と同じ js-yaml を使う）, `http.ts`（タイムアウト・
+    （front matter の生成／分割。js-yaml で書く。Astro 7.4 以降の読み手は yaml パッケージで、
+    js-yaml より厳しい — `tests/posts-integrity.test.ts` は Astro 本体の `parseFrontmatter` で全記事を読む）, `http.ts`（タイムアウト・
     リトライ・読み込みサイズ上限・charset 判定）, `rss.ts`（RSS 1.0/2.0・Atom を同じ形に
     正規化）, `article.ts`（cheerio による本文抽出）, `boilerplate.ts`（ログイン誘導や
     ボット判定ページを本文と取り違えないための判定）, `sources/twitter.ts`（x.com の

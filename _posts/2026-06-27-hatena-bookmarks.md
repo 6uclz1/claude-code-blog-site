@@ -3,22 +3,15 @@ layout: post
 title: "はてなブックマーク 2026年06月27日 の記事まとめ (7件)"
 date: 2026-06-28 08:58:00 +0900
 permalink: /2026/06/27/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月27日分の7件の記事をまとめました。
-
-- GitHub ActionsでAI to Humanになるようレビューフローをコントロールする - プププなテクブ
-
-- 自分が詳しくない領域でAIを使う #プロヒス2026
-
-- コードから仕様書を逆生成するWebアプリ「cc-rsg-web」を公開しました
-
-- 作って使うAIエージェント —— Pi Coding Agentで足りない機能を自作しよう
-
-- Actions steps can now be run in parallel - GitHub Changelog
-
-- Authorization Design as a User Story：権限設計を通して学ぶ、業務フローとユーザーストーリーのポイント - freee Developers Hub
-
-- Claude Enterprise全社導入で何を検討し、何をやらなかったか - メドピア開発者ブログ
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月27日分の7件の記事をまとめました。
+  - GitHub ActionsでAI to Humanになるようレビューフローをコントロールする - プププなテクブ
+  - 自分が詳しくない領域でAIを使う #プロヒス2026
+  - コードから仕様書を逆生成するWebアプリ「cc-rsg-web」を公開しました
+  - 作って使うAIエージェント —— Pi Coding Agentで足りない機能を自作しよう
+  - Actions steps can now be run in parallel - GitHub Changelog
+  - Authorization Design as a User Story：権限設計を通して学ぶ、業務フローとユーザーストーリーのポイント - freee Developers Hub
+  - Claude Enterprise全社導入で何を検討し、何をやらなかったか - メドピア開発者ブログ 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年06月27日分の7件の記事をまとめました。

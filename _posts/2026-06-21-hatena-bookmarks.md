@@ -3,14 +3,11 @@ layout: post
 title: "はてなブックマーク 2026年06月21日 の記事まとめ (3件)"
 date: 2026-06-21 09:00:00 +0900
 permalink: /2026/06/21/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月21日分の3件の記事をまとめました。
-
-- Steering Claude Code: skills, hooks, subagents and more | Claude
-
-- GitHub - zhaofengli/nix-homebrew: Homebrew installation manager for nix-darwin
-
-- Claude Codeをどのように キャッチアップしているか
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月21日分の3件の記事をまとめました。
+  - Steering Claude Code: skills, hooks, subagents and more | Claude
+  - GitHub - zhaofengli/nix-homebrew: Homebrew installation manager for nix-darwin
+  - Claude Codeをどのように キャッチアップしているか 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年06月21日分の3件の記事をまとめました。

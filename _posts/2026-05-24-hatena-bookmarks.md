@@ -3,20 +3,14 @@ layout: post
 title: "はてなブックマーク 2026年05月24日 の記事まとめ (6件)"
 date: 2026-05-25 08:55:57 +0900
 permalink: /2026/05/24/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年05月24日分の6件の記事をまとめました。
-
-- Claude Code に質の高いPR書かせる Google Engineering Practices 食わせたスキル - izanami
-
-- Keyboard Quantizer Mini
-
-- no slop grenade
-
-- 聞こえるのに、伝えられない。可愛いオペレーターとの一方通行の通信で宇宙の孤独を生き延びる『Calling』が刺さりすぎた
-
-- TSKaigi 2026 発表資料まとめ
-
-- OpenClawで脆弱性情報収集と自社システムチェック判定を定期自動稼働させた - Qiita
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年05月24日分の6件の記事をまとめました。
+  - Claude Code に質の高いPR書かせる Google Engineering Practices 食わせたスキル - izanami
+  - Keyboard Quantizer Mini
+  - no slop grenade
+  - 聞こえるのに、伝えられない。可愛いオペレーターとの一方通行の通信で宇宙の孤独を生き延びる『Calling』が刺さりすぎた
+  - TSKaigi 2026 発表資料まとめ
+  - OpenClawで脆弱性情報収集と自社システムチェック判定を定期自動稼働させた - Qiita 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年05月24日分の6件の記事をまとめました。

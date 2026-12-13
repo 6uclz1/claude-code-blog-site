@@ -3,18 +3,13 @@ layout: post
 title: "はてなブックマーク 2026年05月23日 の記事まとめ (5件)"
 date: 2026-05-24 08:53:46 +0900
 permalink: /2026/05/23/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年05月23日分の5件の記事をまとめました。
-
-- GitHub - charlesvestal/schwung: An open framework for additional synths, FX and tools for the Ableton Move
-
-- GitHub - yukincom/StackChan_EX_Amigo
-
-- 「これがほしかった」AIで業務フローをつくる｜すぅ | AI駆動PM
-
-- 日々の開発で使っているClaude Code Skills
-
-- tufte-viz Claude Code skill — Edward Tufte data visualization principles
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年05月23日分の5件の記事をまとめました。
+  - GitHub - charlesvestal/schwung: An open framework for additional synths, FX and tools for the Ableton Move
+  - GitHub - yukincom/StackChan_EX_Amigo
+  - 「これがほしかった」AIで業務フローをつくる｜すぅ | AI駆動PM
+  - 日々の開発で使っているClaude Code Skills
+  - tufte-viz Claude Code skill — Edward Tufte data visualization principles 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年05月23日分の5件の記事をまとめました。
