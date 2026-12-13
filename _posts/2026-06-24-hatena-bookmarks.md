@@ -3,14 +3,11 @@ layout: post
 title: "はてなブックマーク 2026年06月24日 の記事まとめ (3件)"
 date: 2026-06-24 09:00:00 +0900
 permalink: /2026/06/24/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月24日分の3件の記事をまとめました。
-
-- 相次ぐGitHub Actions 侵害から学ぶ、初期アクセス手法と開発者が知っておきたい対策 - GMO Flatt Security Blog
-
-- Deploy from Claude Design to Vercel - Vercel
-
-- https://x.com/Fumiya_Kume/status/2069361171124441266?s=20
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月24日分の3件の記事をまとめました。
+  - 相次ぐGitHub Actions 侵害から学ぶ、初期アクセス手法と開発者が知っておきたい対策 - GMO Flatt Security Blog
+  - Deploy from Claude Design to Vercel - Vercel
+  - https://x.com/Fumiya_Kume/status/2069361171124441266?s=20 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年06月24日分の3件の記事をまとめました。

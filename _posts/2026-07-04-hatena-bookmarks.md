@@ -3,38 +3,23 @@ layout: post
 title: "はてなブックマーク 2026年07月04日 の記事まとめ (15件)"
 date: 2026-07-05 08:58:57 +0900
 permalink: /2026/07/04/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年07月04日分の15件の記事をまとめました。
-
-- 【Harness Engineering入門】AIエージェントを制御するアプローチ - Findy Media
-
-- GitHub - jayu/rev-dep: Dependency analysis and optimization toolkit for modern JavaScript and TypeScript codebases. Enforce dependency graph hygiene and remove unused code with a very fast CLI.
-
-- GitHub - 852wa/Anime2.5DRig
-
-- https://x.com/keisuke_unname/status/2072961648185499824?s=20
-
-- フィジカルAI開発Conference 2026 ー ソフトウェアで変わるハードウェアの開発現場
-
-- 仕様漏れ実装漏れをなくすトレーサビリティAI基盤のご紹介
-
-- 「コーディングはボトルネックだったためしがない」　AI駆動開発の盲点と成果が出ない理由、Gartnerが明かす
-
-- imaimai-front-templete/docs/agent-workflow.md at main · imaimai17468/imaimai-front-templete
-
-- AI時代にテックリードとして重視していること - Money Forward Developers Blog
-
-- GitHub - teamchong/pxpipe: cut Fable 5 token usage by rendering text context as images
-
-- AIエージェント、大企業の約半数で本番運用　民間調査 - 日本経済新聞
-
-- Attentionの最前線2026
-
-- Devinの組織運用 - 開発現場での活用とガバナンス
-
-- AIに8割書かせたコード、半年運用の答え合わせ。効いた3つと、腐った3つ
-
-- AIで実装コストが低くなった今、エンジニアは上流に行くべきか？｜いしい
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年07月04日分の15件の記事をまとめました。
+  - 【Harness Engineering入門】AIエージェントを制御するアプローチ - Findy Media
+  - GitHub - jayu/rev-dep: Dependency analysis and optimization toolkit for modern JavaScript and TypeScript codebases. Enforce dependency graph hygiene and remove unused code with a very fast CLI.
+  - GitHub - 852wa/Anime2.5DRig
+  - https://x.com/keisuke_unname/status/2072961648185499824?s=20
+  - フィジカルAI開発Conference 2026 ー ソフトウェアで変わるハードウェアの開発現場
+  - 仕様漏れ実装漏れをなくすトレーサビリティAI基盤のご紹介
+  - 「コーディングはボトルネックだったためしがない」　AI駆動開発の盲点と成果が出ない理由、Gartnerが明かす
+  - imaimai-front-templete/docs/agent-workflow.md at main · imaimai17468/imaimai-front-templete
+  - AI時代にテックリードとして重視していること - Money Forward Developers Blog
+  - GitHub - teamchong/pxpipe: cut Fable 5 token usage by rendering text context as images
+  - AIエージェント、大企業の約半数で本番運用　民間調査 - 日本経済新聞
+  - Attentionの最前線2026
+  - Devinの組織運用 - 開発現場での活用とガバナンス
+  - AIに8割書かせたコード、半年運用の答え合わせ。効いた3つと、腐った3つ
+  - AIで実装コストが低くなった今、エンジニアは上流に行くべきか？｜いしい 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年07月04日分の15件の記事をまとめました。

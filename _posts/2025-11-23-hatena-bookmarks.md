@@ -3,12 +3,10 @@ layout: post
 title: "はてなブックマーク 2025年11月23日 の記事まとめ (2件)"
 date: 2025-11-24 08:13:46 +0900
 permalink: /2025/11/23/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2025年11月23日分の2件の記事をまとめました。
-
-- ITベンダーの皆様、御社SaaSの導入を社内で止めていたのは、私です｜dx_note
-
-- Linux Foundation Education、無料オンラインコース「Linuxカーネル開発 初心者向けガイド」の提供を開始 - The Linux Foundation
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2025年11月23日分の2件の記事をまとめました。
+  - ITベンダーの皆様、御社SaaSの導入を社内で止めていたのは、私です｜dx_note
+  - Linux Foundation Education、無料オンラインコース「Linuxカーネル開発 初心者向けガイド」の提供を開始 - The Linux Foundation 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2025年11月23日分の2件の記事をまとめました。

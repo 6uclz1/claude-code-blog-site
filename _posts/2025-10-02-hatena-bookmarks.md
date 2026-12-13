@@ -3,20 +3,14 @@ layout: post
 title: "はてなブックマーク 2025年10月02日 の記事まとめ (6件)"
 date: 2025-10-03 08:14:01 +0900
 permalink: /2025/10/02/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2025年10月02日分の6件の記事をまとめました。
-
-- 国立情報学研究所 大規模言語モデル研究開発センター
-
-- 国立情報学研究所における大規模言語モデル構築への協力について｜国立国会図書館―National Diet Library
-
-- Terraform MCP ServerがHCP Terraformと連携できるようになったのでClaude CodeでHCP TerraformにWorkspaceを作ってみた | DevelopersIO
-
-- useEffectEvent フックを使って useEffect ともっと上手く付き合おう
-
-- システムを作る人がまず理解すべきシステム思考の基礎 - じゃあ、おうちで学べる
-
-- アサヒGHDシステム障害、ランサムウエア攻撃か　新製品発売は延期 - 日本経済新聞
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2025年10月02日分の6件の記事をまとめました。
+  - 国立情報学研究所 大規模言語モデル研究開発センター
+  - 国立情報学研究所における大規模言語モデル構築への協力について｜国立国会図書館―National Diet Library
+  - Terraform MCP ServerがHCP Terraformと連携できるようになったのでClaude CodeでHCP TerraformにWorkspaceを作ってみた | DevelopersIO
+  - useEffectEvent フックを使って useEffect ともっと上手く付き合おう
+  - システムを作る人がまず理解すべきシステム思考の基礎 - じゃあ、おうちで学べる
+  - アサヒGHDシステム障害、ランサムウエア攻撃か　新製品発売は延期 - 日本経済新聞 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2025年10月02日分の6件の記事をまとめました。

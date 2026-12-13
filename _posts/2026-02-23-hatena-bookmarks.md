@@ -3,26 +3,17 @@ layout: post
 title: "はてなブックマーク 2026年02月23日 の記事まとめ (9件)"
 date: 2026-02-24 08:32:09 +0900
 permalink: /2026/02/23/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年02月23日分の9件の記事をまとめました。
-
-- AIの身体を作る話｜6uclz1
-
-- 支援先のQAチームにClaude Codeを導入してテストケース生成を自動化した話
-
-- AI Coding Agent でおかしくなりそう / 自分を保つために - たにしきんぐダム
-
-- 定例ミーティングのなくし方
-
-- CLIを書いてるなら、まずOTLPでtracesとeventsを吐けるようにするのがオススメ - Kengo's blog
-
-- 最近のAIに関する所感｜catatsuy
-
-- バイブコーディング・イズデッド・イズデッド
-
-- How Anthropic teams use Claude Code | Claude
-
-- GitHub - RaphGL/Tuckr: Super powered replacement for GNU Stow
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年02月23日分の9件の記事をまとめました。
+  - AIの身体を作る話｜6uclz1
+  - 支援先のQAチームにClaude Codeを導入してテストケース生成を自動化した話
+  - AI Coding Agent でおかしくなりそう / 自分を保つために - たにしきんぐダム
+  - 定例ミーティングのなくし方
+  - CLIを書いてるなら、まずOTLPでtracesとeventsを吐けるようにするのがオススメ - Kengo's blog
+  - 最近のAIに関する所感｜catatsuy
+  - バイブコーディング・イズデッド・イズデッド
+  - How Anthropic teams use Claude Code | Claude
+  - GitHub - RaphGL/Tuckr: Super powered replacement for GNU Stow 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年02月23日分の9件の記事をまとめました。

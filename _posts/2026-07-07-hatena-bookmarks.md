@@ -3,18 +3,13 @@ layout: post
 title: "はてなブックマーク 2026年07月07日 の記事まとめ (5件)"
 date: 2026-07-08 08:54:08 +0900
 permalink: /2026/07/07/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年07月07日分の5件の記事をまとめました。
-
-- 「レビューするくらいなら自分でやった方が早い」問題について｜柳川慶太
-
-- SFから持ち帰ったAIエンジニアリングの現在地 〜AI Engineer World's Fair 2026 参加レポート〜｜kagaya
-
-- https://x.com/kgsi/status/2074270068868026759?s=20
-
-- A global workspace in language models
-
-- hunk — review-first terminal diff viewer
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年07月07日分の5件の記事をまとめました。
+  - 「レビューするくらいなら自分でやった方が早い」問題について｜柳川慶太
+  - SFから持ち帰ったAIエンジニアリングの現在地 〜AI Engineer World's Fair 2026 参加レポート〜｜kagaya
+  - https://x.com/kgsi/status/2074270068868026759?s=20
+  - A global workspace in language models
+  - hunk — review-first terminal diff viewer 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年07月07日分の5件の記事をまとめました。

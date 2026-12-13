@@ -3,23 +3,17 @@ layout: post
 title: "はてなブックマーク記事まとめ - 2025年06月22日"
 date: 2025-06-22 09:00:00 +0900
 permalink: /2025/06/22/bookmark-summary/
-excerpt: "提供された記事は、Claude Codeに代表されるAIの進化がソフトウェア開発に与える影響と、エンジニアの新しい役割や効率化ツールに焦点を当てています。加えて、手頃な価格で楽しめる中毒性のあるゲームや、大規模な電子書籍セールの情報も紹介されています。
+excerpt: |
+  提供された記事は、Claude Codeに代表されるAIの進化がソフトウェア開発に与える影響と、エンジニアの新しい役割や効率化ツールに焦点を当てています。加えて、手頃な価格で楽しめる中毒性のあるゲームや、大規模な電子書籍セールの情報も紹介されています。
+  - [Claude Code時代のソフトウェアエンジニア生存戦略｜suthio](https://note.com/suthio/n/n4f79fbe4efda)
 
-- [Claude Code時代のソフトウェアエンジニア生存戦略｜suthio](https://note.com/suthio/n/n4f79fbe4efda)
+  - [ホントに320円で遊べていいんですか？ “呪文詠唱”ローグライト「スペルトナエル」にハマってGWが溶けた記録｜てっけん](https://note.com/tekken8810/n/nae90abf111e2)
 
+  - [早川書房の3000作品以上が最大80％割引のビッグな電子書籍セールがきたので、新作ノンフィクション・SFを中心にオススメを紹介する - 基本読書](https://huyukiitoichi.hatenadiary.jp/entry/2025/06/22/080000)
 
-- [ホントに320円で遊べていいんですか？ “呪文詠唱”ローグライト「スペルトナエル」にハマってGWが溶けた記録｜てっけん](https://note.com/tekken8810/n/nae90abf111e2)
+  - [GitHub - qdhenry/Claude-Command-Suite: Professional slash commands for Claude Code that provide structured workflows for software development tasks including code review, feature creation, security auditing, and architectural analysis.](https://github.com/qdhenry/Claude-Command-Suite)
 
-
-- [早川書房の3000作品以上が最大80％割引のビッグな電子書籍セールがきたので、新作ノンフィクション・SFを中心にオススメを紹介する - 基本読書](https://huyukiitoichi.hatenadiary.jp/entry/2025/06/22/080000)
-
-
-- [GitHub - qdhenry/Claude-Command-Suite: Professional slash commands for Claude Code that provide structured workflows for software development tasks including code review, feature creation, security auditing, and architectural analysis.](https://github.com/qdhenry/Claude-Command-Suite)
-
-
-- [【Claude Code】カスタムSlash Commandの作り方とコマンド例を紹介する](https://zenn.dev/oikon/articles/cb11b84f891228)
-
-"
+  - [【Claude Code】カスタムSlash Commandの作り方とコマンド例を紹介する](https://zenn.dev/oikon/articles/cb11b84f891228)
 ---
 昨日のはてなブックマークから気になった記事をAIで要約してお届けします。
 

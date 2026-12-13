@@ -3,20 +3,14 @@ layout: post
 title: "はてなブックマーク 2025年09月21日 の記事まとめ (6件)"
 date: 2025-09-22 08:13:56 +0900
 permalink: /2025/09/21/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2025年09月21日分の6件の記事をまとめました。
-
-- 松戸市立博物館
-
-- フロントエンド開発に役立つクライアントプログラム共通のノウハウ / Universal client-side programming best practices for frontend development
-
-- AIがコード書きすぎ問題にはAIで立ち向かえ
-
-- modern-frontend-design-pattern
-
-- GitHub - stateless-me/uuidv47: ⚡ UUIDv47 = v4 privacy + v7 performance
-
-- GitHub - nektos/act: Run your GitHub Actions locally 🚀
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2025年09月21日分の6件の記事をまとめました。
+  - 松戸市立博物館
+  - フロントエンド開発に役立つクライアントプログラム共通のノウハウ / Universal client-side programming best practices for frontend development
+  - AIがコード書きすぎ問題にはAIで立ち向かえ
+  - modern-frontend-design-pattern
+  - GitHub - stateless-me/uuidv47: ⚡ UUIDv47 = v4 privacy + v7 performance
+  - GitHub - nektos/act: Run your GitHub Actions locally 🚀 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2025年09月21日分の6件の記事をまとめました。

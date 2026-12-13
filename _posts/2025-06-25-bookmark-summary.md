@@ -3,17 +3,13 @@ layout: post
 title: "はてなブックマーク記事まとめ - 2025年06月25日"
 date: 2025-06-26 08:14:27 +0900
 permalink: /2025/06/25/bookmark-summary/
-excerpt: "これらの記事は、GoogleのAIモデル「Gemini」が開発者支援（Gemini CLI）やロボットの自律動作（Gemini Robotics On-Device）を革新していること、そして開発環境のセキュリティを強化するツール（VSCan）の登場といった、テクノロジー分野におけるAIとツー...
+excerpt: |
+  これらの記事は、GoogleのAIモデル「Gemini」が開発者支援（Gemini CLI）やロボットの自律動作（Gemini Robotics On-Device）を革新していること、そして開発環境のセキュリティを強化するツール（VSCan）の登場といった、テクノロジー分野におけるAIとツー...
+  - [悪意のあるVSCode拡張機能を検出できる「VSCan」](https://gigazine.net/news/20250625-vscan/)
 
-- [悪意のあるVSCode拡張機能を検出できる「VSCan」](https://gigazine.net/news/20250625-vscan/)
+  - [Gemini CLI: your open-source AI agent](https://blog.google/technology/developers/introducing-gemini-cli-open-source-ai-agent/)
 
-
-- [Gemini CLI: your open-source AI agent](https://blog.google/technology/developers/introducing-gemini-cli-open-source-ai-agent/)
-
-
-- [Googleがインターネット接続不要でローカル動作する高性能ロボットAIモデル「Gemini Robotics On-Device」を発表](https://gigazine.net/news/20250625-gemini-robotics-on-device/)
-
-"
+  - [Googleがインターネット接続不要でローカル動作する高性能ロボットAIモデル「Gemini Robotics On-Device」を発表](https://gigazine.net/news/20250625-gemini-robotics-on-device/)
 ---
 昨日のはてなブックマークから気になった記事をAIで要約してお届けします。
 

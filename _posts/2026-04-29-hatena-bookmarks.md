@@ -3,16 +3,12 @@ layout: post
 title: "はてなブックマーク 2026年04月29日 の記事まとめ (4件)"
 date: 2026-04-30 08:49:32 +0900
 permalink: /2026/04/29/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年04月29日分の4件の記事をまとめました。
-
-- Claude の Blender Connector の使い方｜npaka
-
-- エーアイ、3D CAD もやってほしい 2026 - 重力に縋るな
-
-- Claude Code Skills × 投資分析シリーズ — 記事一覧
-
-- Ghostty Is Leaving GitHub
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年04月29日分の4件の記事をまとめました。
+  - Claude の Blender Connector の使い方｜npaka
+  - エーアイ、3D CAD もやってほしい 2026 - 重力に縋るな
+  - Claude Code Skills × 投資分析シリーズ — 記事一覧
+  - Ghostty Is Leaving GitHub 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年04月29日分の4件の記事をまとめました。

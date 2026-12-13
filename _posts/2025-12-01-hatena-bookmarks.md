@@ -3,38 +3,23 @@ layout: post
 title: "はてなブックマーク 2025年12月01日 の記事まとめ (15件)"
 date: 2025-12-02 08:17:18 +0900
 permalink: /2025/12/01/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2025年12月01日分の15件の記事をまとめました。
-
-- claude-code/plugins/frontend-design/skills/frontend-design/SKILL.md at main · anthropics/claude-code
-
-- Claude Code × Playwright MCP で自動デバッグ - hacomono TECH BLOG
-
-- Amazon Bedrock Knowledge Bases + S3 Vectors を CloudFormation で実装する - Qiita
-
-- 【iOS/Core NFC】MIFAREコマンドを駆使して、パスワードで保護されたNFCタグからデータを読み出す
-
-- AWSがGoogle Cloudとの高速接続を発表、来年にはAzureとも接続。「AWS Interconnect」プレビュー開始
-
-- 初級botで裁量トレード
-
-- 業務改善とは「人の弱さと向き合う」こと　だからkintoneの利用は“あきらめた” (1/2)
-
-- AIを使う開発者は自分の好みの言語よりも、AIのハルシネーションが少ないTypeScriptのような型付け言語を選ぶようになる。GitHubがAIによる変化を予想
-
-- AWS announces a preview of the AWS MCP Server - AWS
-
-- OCR技術の変遷と日本語対応モデルの性能検証 - LayerX エンジニアブログ
-
-- Introducing AWS Lambda Managed Instances: Serverless simplicity with EC2 flexibility | Amazon Web Services
-
-- S&P500神話の終わる時　～インデックス投資バブルの形成過程と、AI投資がもたらす株式市場のレジームチェンジ～｜五月（片山晃）
-
-- GitHub - BrokenSource/DepthFlow: 🌊 Images to → 3D Parallax effect video. A free and open source ImmersityAI alternative
-
-- 超高速SQL単体テスト rawsql-ts/pg-testkit
-
-- Auth.jsを引き継いだBetter Authについて、調べてみたぜ
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2025年12月01日分の15件の記事をまとめました。
+  - claude-code/plugins/frontend-design/skills/frontend-design/SKILL.md at main · anthropics/claude-code
+  - Claude Code × Playwright MCP で自動デバッグ - hacomono TECH BLOG
+  - Amazon Bedrock Knowledge Bases + S3 Vectors を CloudFormation で実装する - Qiita
+  - 【iOS/Core NFC】MIFAREコマンドを駆使して、パスワードで保護されたNFCタグからデータを読み出す
+  - AWSがGoogle Cloudとの高速接続を発表、来年にはAzureとも接続。「AWS Interconnect」プレビュー開始
+  - 初級botで裁量トレード
+  - 業務改善とは「人の弱さと向き合う」こと　だからkintoneの利用は“あきらめた” (1/2)
+  - AIを使う開発者は自分の好みの言語よりも、AIのハルシネーションが少ないTypeScriptのような型付け言語を選ぶようになる。GitHubがAIによる変化を予想
+  - AWS announces a preview of the AWS MCP Server - AWS
+  - OCR技術の変遷と日本語対応モデルの性能検証 - LayerX エンジニアブログ
+  - Introducing AWS Lambda Managed Instances: Serverless simplicity with EC2 flexibility | Amazon Web Services
+  - S&P500神話の終わる時　～インデックス投資バブルの形成過程と、AI投資がもたらす株式市場のレジームチェンジ～｜五月（片山晃）
+  - GitHub - BrokenSource/DepthFlow: 🌊 Images to → 3D Parallax effect video. A free and open source ImmersityAI alternative
+  - 超高速SQL単体テスト rawsql-ts/pg-testkit
+  - Auth.jsを引き継いだBetter Authについて、調べてみたぜ 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2025年12月01日分の15件の記事をまとめました。

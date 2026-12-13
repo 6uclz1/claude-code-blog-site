@@ -3,14 +3,11 @@ layout: post
 title: "はてなブックマーク 2025年12月30日 の記事まとめ (3件)"
 date: 2025-12-31 08:14:49 +0900
 permalink: /2025/12/30/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2025年12月30日分の3件の記事をまとめました。
-
-- https://sosukesuzuki.dev/posts/2025/
-
-- Node.jsのSingle Executable Applications (SEA) で作る、配布しやすいNode.js アプリ
-
-- おい、おい、おい、おい、おい、おい、おい、おい、おい、おい、おい、おい、おい、おい、おい、おい、 - じゃあ、おうちで学べる
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2025年12月30日分の3件の記事をまとめました。
+  - https://sosukesuzuki.dev/posts/2025/
+  - Node.jsのSingle Executable Applications (SEA) で作る、配布しやすいNode.js アプリ
+  - おい、おい、おい、おい、おい、おい、おい、おい、おい、おい、おい、おい、おい、おい、おい、おい、 - じゃあ、おうちで学べる 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2025年12月30日分の3件の記事をまとめました。

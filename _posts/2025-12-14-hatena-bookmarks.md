@@ -3,24 +3,16 @@ layout: post
 title: "はてなブックマーク 2025年12月14日 の記事まとめ (8件)"
 date: 2025-12-15 08:14:54 +0900
 permalink: /2025/12/14/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2025年12月14日分の8件の記事をまとめました。
-
-- 国立がん研究センターのがんになったら手にとるガイド：[国立がん研究センター　がん情報サービス　一般の方へ]
-
-- await は Promise 以外のオブジェクトでも値を取り出せる
-
-- おもしろかったYoutube 2025 - Untitled
-
-- Lessons from React2Shell
-
-- AWS構成図を生成するためにAgent Skillsで試行錯誤してみた | DevelopersIO
-
-- https://x.com/apathy_pm/status/1998521538874896708?s=20
-
-- スターの多いOSSは、どのようなAGENTS.mdを記述しているのか調べてみました - freee Developers Hub
-
-- AWS設計ガイドラインを公開しました | フューチャー技術ブログ
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2025年12月14日分の8件の記事をまとめました。
+  - 国立がん研究センターのがんになったら手にとるガイド：[国立がん研究センター　がん情報サービス　一般の方へ]
+  - await は Promise 以外のオブジェクトでも値を取り出せる
+  - おもしろかったYoutube 2025 - Untitled
+  - Lessons from React2Shell
+  - AWS構成図を生成するためにAgent Skillsで試行錯誤してみた | DevelopersIO
+  - https://x.com/apathy_pm/status/1998521538874896708?s=20
+  - スターの多いOSSは、どのようなAGENTS.mdを記述しているのか調べてみました - freee Developers Hub
+  - AWS設計ガイドラインを公開しました | フューチャー技術ブログ 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2025年12月14日分の8件の記事をまとめました。

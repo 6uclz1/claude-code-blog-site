@@ -3,16 +3,12 @@ layout: post
 title: "はてなブックマーク 2026年02月21日 の記事まとめ (4件)"
 date: 2026-02-22 08:18:54 +0900
 permalink: /2026/02/21/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年02月21日分の4件の記事をまとめました。
-
-- Claude Codeで実践する仕様(スペック)駆動開発入門 - yoshidashingo
-
-- GitHub - theseus-rs/postgresql-embedded: Embed PostgreSQL database
-
-- https://x.com/naoya_ito/status/2025024559070748901?s=12
-
-- トランプ相互関税は違憲　米最高裁が判決、還付は明示せず - 日本経済新聞
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年02月21日分の4件の記事をまとめました。
+  - Claude Codeで実践する仕様(スペック)駆動開発入門 - yoshidashingo
+  - GitHub - theseus-rs/postgresql-embedded: Embed PostgreSQL database
+  - https://x.com/naoya_ito/status/2025024559070748901?s=12
+  - トランプ相互関税は違憲　米最高裁が判決、還付は明示せず - 日本経済新聞 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年02月21日分の4件の記事をまとめました。

@@ -3,20 +3,14 @@ layout: post
 title: "はてなブックマーク 2026年05月22日 の記事まとめ (6件)"
 date: 2026-05-22 09:00:00 +0900
 permalink: /2026/05/22/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年05月22日分の6件の記事をまとめました。
-
-- GitHub - rhysd/actionlint: :octocat: Static checker for GitHub Actions workflow files
-
-- GitHub - zizmorcore/zizmor: Static analysis for GitHub Actions
-
-- 私は雨と夜の踊り子
-
-- 東京科学大学､AI･ロボ実装の複合ビル開発　NTTや日立など70社･団体と - 日本経済新聞
-
-- Postmortem: Nx Console v18.95.0 supply-chain compromise | Nx Blog
-
-- Introducing Socket Firewall: Free, Proactive Protection for Your Software Supply Chain
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年05月22日分の6件の記事をまとめました。
+  - GitHub - rhysd/actionlint: :octocat: Static checker for GitHub Actions workflow files
+  - GitHub - zizmorcore/zizmor: Static analysis for GitHub Actions
+  - 私は雨と夜の踊り子
+  - 東京科学大学､AI･ロボ実装の複合ビル開発　NTTや日立など70社･団体と - 日本経済新聞
+  - Postmortem: Nx Console v18.95.0 supply-chain compromise | Nx Blog
+  - Introducing Socket Firewall: Free, Proactive Protection for Your Software Supply Chain 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年05月22日分の6件の記事をまとめました。

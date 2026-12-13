@@ -3,18 +3,13 @@ layout: post
 title: "はてなブックマーク 2026年05月13日 の記事まとめ (5件)"
 date: 2026-05-14 08:53:04 +0900
 permalink: /2026/05/13/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年05月13日分の5件の記事をまとめました。
-
-- ソフトウェアの「設計原則」を、なぜ一部のエンジニアは生理的に嫌うのか
-
-- Notion Developer Platform Launch — May 13
-
-- https://lapras.com/events/50
-
-- 駆け込み面接 - megamouthの葬列
-
-- TanStack npm Packages Compromised in Ongoing Mini Shai-Hulud...
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年05月13日分の5件の記事をまとめました。
+  - ソフトウェアの「設計原則」を、なぜ一部のエンジニアは生理的に嫌うのか
+  - Notion Developer Platform Launch — May 13
+  - https://lapras.com/events/50
+  - 駆け込み面接 - megamouthの葬列
+  - TanStack npm Packages Compromised in Ongoing Mini Shai-Hulud... 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年05月13日分の5件の記事をまとめました。

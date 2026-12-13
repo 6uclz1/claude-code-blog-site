@@ -3,18 +3,13 @@ layout: post
 title: "はてなブックマーク 2025年09月14日 の記事まとめ (5件)"
 date: 2025-09-15 08:13:43 +0900
 permalink: /2025/09/14/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2025年09月14日分の5件の記事をまとめました。
-
-- Azure Live Interpreter API の発表 ー リアルタイム自動翻訳をすぐに組み込める｜daka | Microsoft | AI
-
-- 2025年、依然Whisper一強？日本語文字起こしモデル徹底比較 ─ Whisperv3・WhisperX・kotoba2.2
-
-- AIミーティングノートで会議の記録を完璧に保存
-
-- TypeScriptの型推論でCLIバリデーションをなくせた話
-
-- The second wave of MCP: Building for LLMs, not developers - Vercel
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2025年09月14日分の5件の記事をまとめました。
+  - Azure Live Interpreter API の発表 ー リアルタイム自動翻訳をすぐに組み込める｜daka | Microsoft | AI
+  - 2025年、依然Whisper一強？日本語文字起こしモデル徹底比較 ─ Whisperv3・WhisperX・kotoba2.2
+  - AIミーティングノートで会議の記録を完璧に保存
+  - TypeScriptの型推論でCLIバリデーションをなくせた話
+  - The second wave of MCP: Building for LLMs, not developers - Vercel 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2025年09月14日分の5件の記事をまとめました。

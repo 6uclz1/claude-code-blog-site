@@ -3,14 +3,11 @@ layout: post
 title: "はてなブックマーク 2025年12月12日 の記事まとめ (3件)"
 date: 2025-12-13 08:15:57 +0900
 permalink: /2025/12/12/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2025年12月12日分の3件の記事をまとめました。
-
-- ソフトウェアの成分表示？SBOM管理の課題とSSVC・AIを用いたベストプラクティス - NTT docomo Business Engineers' Blog
-
-- Next.jsの脆弱性を数日放置したら暗号通貨マイナーを仕込まれた話 - Qiita
-
-- GitHub Wrapped 2025 - Your Coding Year in Review
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2025年12月12日分の3件の記事をまとめました。
+  - ソフトウェアの成分表示？SBOM管理の課題とSSVC・AIを用いたベストプラクティス - NTT docomo Business Engineers' Blog
+  - Next.jsの脆弱性を数日放置したら暗号通貨マイナーを仕込まれた話 - Qiita
+  - GitHub Wrapped 2025 - Your Coding Year in Review 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2025年12月12日分の3件の記事をまとめました。

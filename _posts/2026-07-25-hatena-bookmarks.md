@@ -3,26 +3,17 @@ layout: post
 title: "はてなブックマーク 2026年07月25日 の記事まとめ (9件)"
 date: 2026-07-26 08:56:15 +0900
 permalink: /2026/07/25/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年07月25日分の9件の記事をまとめました。
-
-- HTML-in-Canvas コンポーネントライブラリ Canvas UI
-
-- タスクを割り振る開発は終わった
-
-- AI時代におけるテストの基礎の再定義 / Rethinking the Fundamentals of Testing in the AI Era
-
-- Rerun の概要｜npaka
-
-- 社内にHTMLをホストする環境を作ったら社内情報の流れが変わった - BASEプロダクトチームブログ
-
-- AIエージェントのための検索
-
-- 伺かゴースト「篠澤さん」安定版 - 8bit canvas - BOOTH
-
-- GitHub - visa/visa-vulnerability-agentic-harness: Visa Vulnerability Agentic Harness
-
-- https://www.anthropic.com/news/claude-opus-5
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年07月25日分の9件の記事をまとめました。
+  - HTML-in-Canvas コンポーネントライブラリ Canvas UI
+  - タスクを割り振る開発は終わった
+  - AI時代におけるテストの基礎の再定義 / Rethinking the Fundamentals of Testing in the AI Era
+  - Rerun の概要｜npaka
+  - 社内にHTMLをホストする環境を作ったら社内情報の流れが変わった - BASEプロダクトチームブログ
+  - AIエージェントのための検索
+  - 伺かゴースト「篠澤さん」安定版 - 8bit canvas - BOOTH
+  - GitHub - visa/visa-vulnerability-agentic-harness: Visa Vulnerability Agentic Harness
+  - https://www.anthropic.com/news/claude-opus-5 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年07月25日分の9件の記事をまとめました。

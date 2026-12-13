@@ -3,20 +3,14 @@ layout: post
 title: "はてなブックマーク 2026年07月05日 の記事まとめ (6件)"
 date: 2026-07-05 09:00:00 +0900
 permalink: /2026/07/05/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年07月05日分の6件の記事をまとめました。
-
-- Release release · bebamocewo/performance_patch_v2
-
-- Migration Guide · Astryx
-
-- ESLintだけでは守れない。Dependency cruiserによるアーキテクチャー保護
-
-- 半導体産業の利益率はどうして高いのか？
-
-- 増えすぎた GitHub Actions を「3層アーキテクチャ」でリファクタリング
-
-- 弊社のブログのネタが減った気がしています - エス・エム・エス エンジニア テックブログ
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年07月05日分の6件の記事をまとめました。
+  - Release release · bebamocewo/performance_patch_v2
+  - Migration Guide · Astryx
+  - ESLintだけでは守れない。Dependency cruiserによるアーキテクチャー保護
+  - 半導体産業の利益率はどうして高いのか？
+  - 増えすぎた GitHub Actions を「3層アーキテクチャ」でリファクタリング
+  - 弊社のブログのネタが減った気がしています - エス・エム・エス エンジニア テックブログ 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年07月05日分の6件の記事をまとめました。

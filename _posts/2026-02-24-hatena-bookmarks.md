@@ -3,18 +3,13 @@ layout: post
 title: "はてなブックマーク 2026年02月24日 の記事まとめ (5件)"
 date: 2026-02-25 08:26:38 +0900
 permalink: /2026/02/24/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年02月24日分の5件の記事をまとめました。
-
-- OpenInference Specification
-
-- Demystifying evals for AI agents
-
-- How I Use Claude Code | Boris Tane
-
-- GitHub - virattt/dexter: An autonomous agent for deep financial research
-
-- Even Realities G2アプリのシンプルな開発方法をまとめてみました - CrossRoad
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年02月24日分の5件の記事をまとめました。
+  - OpenInference Specification
+  - Demystifying evals for AI agents
+  - How I Use Claude Code | Boris Tane
+  - GitHub - virattt/dexter: An autonomous agent for deep financial research
+  - Even Realities G2アプリのシンプルな開発方法をまとめてみました - CrossRoad 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年02月24日分の5件の記事をまとめました。

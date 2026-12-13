@@ -3,42 +3,25 @@ layout: post
 title: "はてなブックマーク 2026年06月25日 の記事まとめ (17件)"
 date: 2026-06-25 09:00:00 +0900
 permalink: /2026/06/25/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月25日分の17件の記事をまとめました。
-
-- Zodに対抗するバリデーションライブラリ（Valibot・ArkType）を比較検証
-
-- 今も「パスワードの定期変更」ルールが生き残っている企業では、何が起きているのか【フォーカス】 - レバテックLAB
-
-- Vite+を爆速で社内デザインシステムに導入してみた
-
-- Goの循環的複雑度と認知的複雑度を計測してコードをシンプルに保つ
-
-- GitHub - trotsky1997/OpenFugu: Open reimplementation of Sakana Fugu — the 'one model to command them all' LLM orchestrator. Read → run → train → serve.
-
-- GitHub - cloudflare/security-audit-skill: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
-
-- 【2026年版】 ベクトル検索䛸 Embedding最前線
-
-- https://x.com/kajikent/status/2070034851823301008?s=20
-
-- 複数システム横断でAIが業務を自律的に実行する環境構築サービスを提供開始
-
-- ループエンジニアリングは、サイバネティクスの再発見だ - じゃあ、おうちで学べる
-
-- 『エンタープライズAWSアカウント設計』を執筆しました。AWS Summit で先着500名様に無料配付します - NRIネットコムBlog
-
-- 個人のプロンプト術をやめて、チームで回るAI駆動開発ループを作った話
-
-- auth.md — Open Protocol for Agent Registration
-
-- cocowa（ここわ）— あなたの街探し
-
-- E2E テストを読めるカタログにする ― AI 時代の振る舞い管理
-
-- Claude Tagという名の新機能登場、設定・テスト・監査ログまで実践レビュー | CloudNative BLOGs
-
-- ハーネスエンジニアリングとは何で、何ではないのか 〜作る側のハーネス、使う側のハーネス〜
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年06月25日分の17件の記事をまとめました。
+  - Zodに対抗するバリデーションライブラリ（Valibot・ArkType）を比較検証
+  - 今も「パスワードの定期変更」ルールが生き残っている企業では、何が起きているのか【フォーカス】 - レバテックLAB
+  - Vite+を爆速で社内デザインシステムに導入してみた
+  - Goの循環的複雑度と認知的複雑度を計測してコードをシンプルに保つ
+  - GitHub - trotsky1997/OpenFugu: Open reimplementation of Sakana Fugu — the 'one model to command them all' LLM orchestrator. Read → run → train → serve.
+  - GitHub - cloudflare/security-audit-skill: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
+  - 【2026年版】 ベクトル検索䛸 Embedding最前線
+  - https://x.com/kajikent/status/2070034851823301008?s=20
+  - 複数システム横断でAIが業務を自律的に実行する環境構築サービスを提供開始
+  - ループエンジニアリングは、サイバネティクスの再発見だ - じゃあ、おうちで学べる
+  - 『エンタープライズAWSアカウント設計』を執筆しました。AWS Summit で先着500名様に無料配付します - NRIネットコムBlog
+  - 個人のプロンプト術をやめて、チームで回るAI駆動開発ループを作った話
+  - auth.md — Open Protocol for Agent Registration
+  - cocowa（ここわ）— あなたの街探し
+  - E2E テストを読めるカタログにする ― AI 時代の振る舞い管理
+  - Claude Tagという名の新機能登場、設定・テスト・監査ログまで実践レビュー | CloudNative BLOGs
+  - ハーネスエンジニアリングとは何で、何ではないのか 〜作る側のハーネス、使う側のハーネス〜 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年06月25日分の17件の記事をまとめました。

@@ -3,18 +3,13 @@ layout: post
 title: "はてなブックマーク 2026年03月05日 の記事まとめ (5件)"
 date: 2026-03-06 08:46:38 +0900
 permalink: /2026/03/05/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年03月05日分の5件の記事をまとめました。
-
-- https://justin.poehnelt.com/posts/rewrite-your-cli-for-ai-agents/
-
-- 【GitHub Actions】スクリプトインジェクションの実践例
-
-- GitHub、Dependabotアラートの担当者割り当て機能を一般提供開始
-
-- コンピュータ科学の神様が「AIに負けた」日 — Donald Knuth『Claude's Cycles』を読み解く - Qiita
-
-- サツキ：初音ミクの歌声を活かすエフェクト・ラックの設計思想
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年03月05日分の5件の記事をまとめました。
+  - https://justin.poehnelt.com/posts/rewrite-your-cli-for-ai-agents/
+  - 【GitHub Actions】スクリプトインジェクションの実践例
+  - GitHub、Dependabotアラートの担当者割り当て機能を一般提供開始
+  - コンピュータ科学の神様が「AIに負けた」日 — Donald Knuth『Claude's Cycles』を読み解く - Qiita
+  - サツキ：初音ミクの歌声を活かすエフェクト・ラックの設計思想 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年03月05日分の5件の記事をまとめました。

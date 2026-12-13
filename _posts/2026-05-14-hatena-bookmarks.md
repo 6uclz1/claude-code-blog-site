@@ -3,26 +3,17 @@ layout: post
 title: "はてなブックマーク 2026年05月14日 の記事まとめ (9件)"
 date: 2026-05-15 08:54:09 +0900
 permalink: /2026/05/14/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年05月14日分の9件の記事をまとめました。
-
-- GitHub - kyegomez/OpenMythos: A theoretical reconstruction of the Claude Mythos architecture, built from first principles using the available research literature.
-
-- NGINXのrewrite脆弱性 CVE-2026-42945 「NGINX Rift」は何を確認すべきか | ワルブリックス株式会社
-
-- 筒井康隆さん「まだ生きてるしどんどん書けるし」「アイデアが出ないと思ったら、また出てくる」…ＡＩの小説には「箸にも棒にもかからんもの」
-
-- 徳丸先生はバイブコーディング製サービスの脆弱性を見抜けるのか
-
-- エンジニア新卒研修の裏側 ~次世代の強いテック組織を作るには~
-
-- Urgent Update: Composer Vulnerability Leaks GitHub Secrets in Plaintext Logs (CVE-2026-45793)
-
-- BitLockerすり抜ける「YellowKey」脆弱性。発見者曰く「意図的なバックドア」
-
-- Notion Developer Platform発表を読み解く：Workers/Agents/CLIで「誰がどう嬉しいのか」を整理する
-
-- Notion CLI - Notion Docs
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年05月14日分の9件の記事をまとめました。
+  - GitHub - kyegomez/OpenMythos: A theoretical reconstruction of the Claude Mythos architecture, built from first principles using the available research literature.
+  - NGINXのrewrite脆弱性 CVE-2026-42945 「NGINX Rift」は何を確認すべきか | ワルブリックス株式会社
+  - 筒井康隆さん「まだ生きてるしどんどん書けるし」「アイデアが出ないと思ったら、また出てくる」…ＡＩの小説には「箸にも棒にもかからんもの」
+  - 徳丸先生はバイブコーディング製サービスの脆弱性を見抜けるのか
+  - エンジニア新卒研修の裏側 ~次世代の強いテック組織を作るには~
+  - Urgent Update: Composer Vulnerability Leaks GitHub Secrets in Plaintext Logs (CVE-2026-45793)
+  - BitLockerすり抜ける「YellowKey」脆弱性。発見者曰く「意図的なバックドア」
+  - Notion Developer Platform発表を読み解く：Workers/Agents/CLIで「誰がどう嬉しいのか」を整理する
+  - Notion CLI - Notion Docs 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年05月14日分の9件の記事をまとめました。

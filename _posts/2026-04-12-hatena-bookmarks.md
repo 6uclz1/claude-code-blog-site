@@ -3,20 +3,14 @@ layout: post
 title: "はてなブックマーク 2026年04月12日 の記事まとめ (6件)"
 date: 2026-04-13 08:29:06 +0900
 permalink: /2026/04/12/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年04月12日分の6件の記事をまとめました。
-
-- 認知科学でAI秘書の記憶を再設計したら別人になった話【プロンプト付き】｜はたけ
-
-- GitHub - vyfor/rattles: 🪇 Minimal terminal spinners for Rust
-
-- 自己評価をGitHub Copilotで半自動化したら、忘れていた貢献まで掘り起こされた
-
-- メルカリのClaude Codeセキュリティ設定の組織配布戦略 - Claude Code Meetup Japan #4
-
-- 27卒エンジニア就活、技術面接ってこんなに難しいの？｜じゃむまる
-
-- 【必須】GitHubとnpmで脆弱なパッケージを入れないための防御設定 8選 - Qiita
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年04月12日分の6件の記事をまとめました。
+  - 認知科学でAI秘書の記憶を再設計したら別人になった話【プロンプト付き】｜はたけ
+  - GitHub - vyfor/rattles: 🪇 Minimal terminal spinners for Rust
+  - 自己評価をGitHub Copilotで半自動化したら、忘れていた貢献まで掘り起こされた
+  - メルカリのClaude Codeセキュリティ設定の組織配布戦略 - Claude Code Meetup Japan #4
+  - 27卒エンジニア就活、技術面接ってこんなに難しいの？｜じゃむまる
+  - 【必須】GitHubとnpmで脆弱なパッケージを入れないための防御設定 8選 - Qiita 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年04月12日分の6件の記事をまとめました。

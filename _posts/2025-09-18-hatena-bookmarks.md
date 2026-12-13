@@ -3,20 +3,14 @@ layout: post
 title: "はてなブックマーク 2025年09月18日 の記事まとめ (6件)"
 date: 2025-09-19 08:14:17 +0900
 permalink: /2025/09/18/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2025年09月18日分の6件の記事をまとめました。
-
-- JAXA | 金星探査機「あかつき」（PLANET-C）の運用終了
-
-- Microsoft Teams通話と会議での音声分離 - Microsoft サポート
-
-- GitHub、総合的なMCPサーバのレジストリを目論む「GitHub MCP Registry」公開
-
-- Metaが問うディスプレイ内蔵AIグラス「Meta Ray-Ban Display」、実機体験からわかること【西田宗千佳のRandomTracking】
-
-- USBケーブル/ポートの性能を確認できる「USB CABLE CHECKER 3」が登場、前モデルより高機能化19日発売
-
-- 中学生時代からネットで音楽制作、著作権にまつわる経験も重ねながら進化し続けるtofubeatsさん
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2025年09月18日分の6件の記事をまとめました。
+  - JAXA | 金星探査機「あかつき」（PLANET-C）の運用終了
+  - Microsoft Teams通話と会議での音声分離 - Microsoft サポート
+  - GitHub、総合的なMCPサーバのレジストリを目論む「GitHub MCP Registry」公開
+  - Metaが問うディスプレイ内蔵AIグラス「Meta Ray-Ban Display」、実機体験からわかること【西田宗千佳のRandomTracking】
+  - USBケーブル/ポートの性能を確認できる「USB CABLE CHECKER 3」が登場、前モデルより高機能化19日発売
+  - 中学生時代からネットで音楽制作、著作権にまつわる経験も重ねながら進化し続けるtofubeatsさん 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2025年09月18日分の6件の記事をまとめました。

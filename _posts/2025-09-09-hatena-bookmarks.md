@@ -3,22 +3,15 @@ layout: post
 title: "はてなブックマーク 2025年09月09日 の記事まとめ (7件)"
 date: 2025-09-10 08:13:43 +0900
 permalink: /2025/09/09/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2025年09月09日分の7件の記事をまとめました。
-
-- 脆弱性情報、勝手に開示しないで　経産省などがクギを刺す　FeliCaの事例念頭か
-
-- PLaMo翻訳のChromeおよびFirefoxブラウザ拡張機能の 提供を開始 - 株式会社Preferred Networks
-
-- JavaScriptビルドツール徹底ガイド──歴史と進化、LINEヤフーの技術選定 - Findy Tools
-
-- Androidファンに衝撃。「Nova Launcher」が事実上の終了、創設者が退社
-
-- npm debug and chalk packages compromised
-
-- AGENTS.md の概要｜npaka
-
-- 元雇われ業務効率化屋の手記（鉄の章）｜uudaiy
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2025年09月09日分の7件の記事をまとめました。
+  - 脆弱性情報、勝手に開示しないで　経産省などがクギを刺す　FeliCaの事例念頭か
+  - PLaMo翻訳のChromeおよびFirefoxブラウザ拡張機能の 提供を開始 - 株式会社Preferred Networks
+  - JavaScriptビルドツール徹底ガイド──歴史と進化、LINEヤフーの技術選定 - Findy Tools
+  - Androidファンに衝撃。「Nova Launcher」が事実上の終了、創設者が退社
+  - npm debug and chalk packages compromised
+  - AGENTS.md の概要｜npaka
+  - 元雇われ業務効率化屋の手記（鉄の章）｜uudaiy 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2025年09月09日分の7件の記事をまとめました。

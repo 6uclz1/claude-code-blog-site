@@ -3,22 +3,15 @@ layout: post
 title: "はてなブックマーク 2025年12月07日 の記事まとめ (7件)"
 date: 2025-12-08 08:14:40 +0900
 permalink: /2025/12/07/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2025年12月07日分の7件の記事をまとめました。
-
-- たかが特別な時間の終わり / It's Only the End of Special Time
-
-- ADサーバーが消えた日 - Qiita
-
-- 幹事が選ぶべき居酒屋（決定版）
-
-- なぜデザインシステムをコードで管理するのか - Findy Tech Blog
-
-- docker-compose.yml で設定できる項目を詳しく解説する【保存版】 - Qiita
-
-- Datadog Logs の検索体験を Snowflake に持ち込む Chrome 拡張 - LayerX エンジニアブログ
-
-- 【幹事必見】期待できない居酒屋の特徴｜yumi
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2025年12月07日分の7件の記事をまとめました。
+  - たかが特別な時間の終わり / It's Only the End of Special Time
+  - ADサーバーが消えた日 - Qiita
+  - 幹事が選ぶべき居酒屋（決定版）
+  - なぜデザインシステムをコードで管理するのか - Findy Tech Blog
+  - docker-compose.yml で設定できる項目を詳しく解説する【保存版】 - Qiita
+  - Datadog Logs の検索体験を Snowflake に持ち込む Chrome 拡張 - LayerX エンジニアブログ
+  - 【幹事必見】期待できない居酒屋の特徴｜yumi 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2025年12月07日分の7件の記事をまとめました。

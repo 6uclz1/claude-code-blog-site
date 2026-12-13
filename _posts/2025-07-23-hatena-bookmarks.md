@@ -3,12 +3,9 @@ layout: post
 title: "はてなブックマーク 2025年07月23日 の記事まとめ (2件)"
 date: 2025-07-24 08:15:44 +0900
 permalink: /2025/07/23/hatena-bookmarks/
-excerpt: "LofreeがKickstarterで先行予約を開始した新型薄型メカニカルキーボード「Flow 2」の要約です。
-
-### 要点
-*   Lofreeの新型メカニカルキーボード「Flow 2」がKickstarterで先行予約を開始。
-*   耐久性と高級感を両立したフルCNCアルミニウム製ボディが特徴。
-*   新開発の薄型POMスイッチ「Cloud Series」を搭載し、打鍵感とLED光透過..."
+excerpt: |-
+  LofreeがKickstarterで先行予約を開始した新型薄型メカニカルキーボード「Flow 2」の要約です。
+  ### 要点 *   Lofreeの新型メカニカルキーボード「Flow 2」がKickstarterで先行予約を開始。 *   耐久性と高級感を両立したフルCNCアルミニウム製ボディが特徴。 *   新開発の薄型POMスイッチ「Cloud Series」を搭載し、打鍵感とLED光透過...
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2025年07月23日分の2件の記事をまとめました。

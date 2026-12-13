@@ -3,16 +3,12 @@ layout: post
 title: "はてなブックマーク 2026年07月17日 の記事まとめ (4件)"
 date: 2026-07-18 08:46:17 +0900
 permalink: /2026/07/17/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年07月17日分の4件の記事をまとめました。
-
-- AIに「レビューして」はもう古い？「敵対的検証」のすすめ
-
-- Claude Artifact
-
-- https://x.com/ClaudeDevs/status/2077489907350856038?s=20
-
-- kansuugatamatsuri-2026/main.pdf at main · pandaman64/kansuugatamatsuri-2026
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年07月17日分の4件の記事をまとめました。
+  - AIに「レビューして」はもう古い？「敵対的検証」のすすめ
+  - Claude Artifact
+  - https://x.com/ClaudeDevs/status/2077489907350856038?s=20
+  - kansuugatamatsuri-2026/main.pdf at main · pandaman64/kansuugatamatsuri-2026 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年07月17日分の4件の記事をまとめました。

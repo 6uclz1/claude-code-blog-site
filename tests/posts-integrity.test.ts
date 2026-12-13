@@ -10,7 +10,10 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { describe, expect, it } from 'vitest';
-import { load } from 'js-yaml';
+// Astro 本体が front matter を読むのと同じ関数で検査する。Astro 7.4 で front matter の
+// パーサが js-yaml から yaml に替わり、js-yaml なら読めていた（仕様上は不正な）複数行の
+// excerpt がビルドを落とすようになった — 別の実装で検査すると、この食い違いを見逃す
+import { parseFrontmatter } from 'astro/markdown';
 
 import { splitFrontMatter } from '../scripts/lib/frontmatter.ts';
 
@@ -32,7 +35,7 @@ async function readPosts(): Promise<Post[]> {
         return { name, data: undefined, error: 'フロントマターがない' };
       }
       try {
-        const parsed: unknown = load(frontMatter);
+        const parsed: unknown = parseFrontmatter(`---\n${frontMatter}\n---\n`).frontmatter;
         if (typeof parsed !== 'object' || parsed === null || Array.isArray(parsed)) {
           return { name, data: undefined, error: 'フロントマターがマッピングでない' };
         }

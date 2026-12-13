@@ -3,16 +3,12 @@ layout: post
 title: "はてなブックマーク 2026年02月27日 の記事まとめ (4件)"
 date: 2026-02-28 08:19:26 +0900
 permalink: /2026/02/27/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年02月27日分の4件の記事をまとめました。
-
-- なぜAIは組織を速くしないのか 令和の腑分け
-
-- Boris Cherny氏の知見を元に作成された、CLAUDE.mdを理解する - Qiita
-
-- 三菱UFJ銀行におけるエンタープライズAI駆動開発のリアル / Enterprise AI_Driven Development at MUFG Bank: The Real Story
-
-- 三菱重工 伊藤社長が語る重厚長大の知能化戦略：CIO AWARD グランプリ（Forbes JAPAN） - Yahoo!ニュース
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年02月27日分の4件の記事をまとめました。
+  - なぜAIは組織を速くしないのか 令和の腑分け
+  - Boris Cherny氏の知見を元に作成された、CLAUDE.mdを理解する - Qiita
+  - 三菱UFJ銀行におけるエンタープライズAI駆動開発のリアル / Enterprise AI_Driven Development at MUFG Bank: The Real Story
+  - 三菱重工 伊藤社長が語る重厚長大の知能化戦略：CIO AWARD グランプリ（Forbes JAPAN） - Yahoo!ニュース 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年02月27日分の4件の記事をまとめました。

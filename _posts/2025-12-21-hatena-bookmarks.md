@@ -3,22 +3,15 @@ layout: post
 title: "はてなブックマーク 2025年12月21日 の記事まとめ (7件)"
 date: 2025-12-22 08:15:44 +0900
 permalink: /2025/12/21/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2025年12月21日分の7件の記事をまとめました。
-
-- イベントソーシングから学ぶ、削除をドメインの言葉で表現する設計
-
-- LLM-as-a-Judge とルーブリック評価
-
-- AI 駆動開発ライフサイクル(AI-DLC):ソフトウェアエンジニアリングの再構築 / AI-DLC Introduction
-
-- GitHub Copilot Agent Skills 入門
-
-- 個人の活動を記録する生成AI時代の日報「Activity Report」が生まれるまで｜hashiyaman
-
-- チーム開発でcopilot-instructions.mdを導入してみたら、コードレビューの負担が減った
-
-- 「継続」は力なり - 継続を知り、Promiseの限界を超え、Effect Systemへ - エムスリーテックブログ
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2025年12月21日分の7件の記事をまとめました。
+  - イベントソーシングから学ぶ、削除をドメインの言葉で表現する設計
+  - LLM-as-a-Judge とルーブリック評価
+  - AI 駆動開発ライフサイクル(AI-DLC):ソフトウェアエンジニアリングの再構築 / AI-DLC Introduction
+  - GitHub Copilot Agent Skills 入門
+  - 個人の活動を記録する生成AI時代の日報「Activity Report」が生まれるまで｜hashiyaman
+  - チーム開発でcopilot-instructions.mdを導入してみたら、コードレビューの負担が減った
+  - 「継続」は力なり - 継続を知り、Promiseの限界を超え、Effect Systemへ - エムスリーテックブログ 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2025年12月21日分の7件の記事をまとめました。

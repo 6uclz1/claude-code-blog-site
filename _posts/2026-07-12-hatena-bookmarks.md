@@ -3,26 +3,17 @@ layout: post
 title: "はてなブックマーク 2026年07月12日 の記事まとめ (9件)"
 date: 2026-07-13 08:47:35 +0900
 permalink: /2026/07/12/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2026年07月12日分の9件の記事をまとめました。
-
-- 早期アクセス
-
-- GitHub - pglayers/pglayers: PostgreSQL Docker images with the extensions you actually need -- pre-built, composable, no compilation.
-
-- Claude Artifact
-
-- [アップデート] AWS MCP Server が AI エージェントからの接続に業界標準の OAuth 2.1（AWS Sign-In 経由）をサポートしたので試してみました | DevelopersIO
-
-- AI-DLC Workflows 2.0 とは何か、そしてどう実装されているか
-
-- tomizi：チームの自己組織化を促進、摩擦の解消とフロー効率の向上を支援する本当の「ほうれんそう」 | ProtoPedia
-
-- https://x.com/johnnyheo/status/2075983863243833540?s=20
-
-- 社員のAI活用、報酬に反映　ホンダは選抜1000人に月最大15万円増 - 日本経済新聞
-
-- ミューテーションテストのススメ
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2026年07月12日分の9件の記事をまとめました。
+  - 早期アクセス
+  - GitHub - pglayers/pglayers: PostgreSQL Docker images with the extensions you actually need -- pre-built, composable, no compilation.
+  - Claude Artifact
+  - [アップデート] AWS MCP Server が AI エージェントからの接続に業界標準の OAuth 2.1（AWS Sign-In 経由）をサポートしたので試してみました | DevelopersIO
+  - AI-DLC Workflows 2.0 とは何か、そしてどう実装されているか
+  - tomizi：チームの自己組織化を促進、摩擦の解消とフロー効率の向上を支援する本当の「ほうれんそう」 | ProtoPedia
+  - https://x.com/johnnyheo/status/2075983863243833540?s=20
+  - 社員のAI活用、報酬に反映　ホンダは選抜1000人に月最大15万円増 - 日本経済新聞
+  - ミューテーションテストのススメ 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2026年07月12日分の9件の記事をまとめました。

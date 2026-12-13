@@ -3,32 +3,23 @@ layout: post
 title: "はてなブックマーク記事まとめ - 2025年06月26日"
 date: 2025-06-27 08:15:24 +0900
 permalink: /2025/06/26/bookmark-summary/
-excerpt: "これらの記事は、AIツール（`gemini-cli`、`claude-code`）の進化と実用的なCLI活用が共通テーマで、機能強化（ウェブ検索連携など）やリッチUI実現技術（React Ink）が注目される一方で、データプライバシーや技術的負債といったAI利用に伴う運用上の課題も議論されています。
+excerpt: |
+  これらの記事は、AIツール（`gemini-cli`、`claude-code`）の進化と実用的なCLI活用が共通テーマで、機能強化（ウェブ検索連携など）やリッチUI実現技術（React Ink）が注目される一方で、データプライバシーや技術的負債といったAI利用に伴う運用上の課題も議論されています。
+  - [gemini-cli の google_web_search が最高](https://zenn.dev/mizchi/articles/gemini-cli-for-google-search)
 
-- [gemini-cli の google_web_search が最高](https://zenn.dev/mizchi/articles/gemini-cli-for-google-search)
+  - [GitHub - shinshin86/oh-my-logo: Display giant ASCII-art logos with colorful gradients in your terminal — like Claude Code or Gemini CLI.](https://github.com/shinshin86/oh-my-logo)
 
+  - [React Ink によるリッチ CLI (ClaudeCodeの裏側のアレ)](https://zenn.dev/mizchi/articles/react-ink-renderer-for-ai-age)
 
-- [GitHub - shinshin86/oh-my-logo: Display giant ASCII-art logos with colorful gradients in your terminal — like Claude Code or Gemini CLI.](https://github.com/shinshin86/oh-my-logo)
+  - [【CSS】まだ width: 100% つかってるやついる⁉︎ いねぇよな⁉︎ - Qiita](https://qiita.com/degudegu2510/items/7079d76beeaa40c206d3)
 
+  - [Gemini CLI利用時の認証方法別プライバシーポリシー](https://zenn.dev/nuits_jp/articles/2025-06-26-gemini-cli-privacy-policy)
 
-- [React Ink によるリッチ CLI (ClaudeCodeの裏側のアレ)](https://zenn.dev/mizchi/articles/react-ink-renderer-for-ai-age)
+  - [25分で解説する「最小権限の原則」を実現するための AWS「ポリシー」大全](https://speakerdeck.com/opelab/25fen-dejie-shuo-suru-zui-xiao-quan-xian-noyuan-ze-woshi-xian-surutameno-aws-porisi-da-quan)
 
+  - [Claude Code Deep Dive (2025/06/30 12:00〜)](https://cartaholdings.connpass.com/event/360380/)
 
-- [【CSS】まだ width: 100% つかってるやついる⁉︎ いねぇよな⁉︎ - Qiita](https://qiita.com/degudegu2510/items/7079d76beeaa40c206d3)
-
-
-- [Gemini CLI利用時の認証方法別プライバシーポリシー](https://zenn.dev/nuits_jp/articles/2025-06-26-gemini-cli-privacy-policy)
-
-
-- [25分で解説する「最小権限の原則」を実現するための AWS「ポリシー」大全](https://speakerdeck.com/opelab/25fen-dejie-shuo-suru-zui-xiao-quan-xian-noyuan-ze-woshi-xian-surutameno-aws-porisi-da-quan)
-
-
-- [Claude Code Deep Dive (2025/06/30 12:00〜)](https://cartaholdings.connpass.com/event/360380/)
-
-
-- [gemini-cli の google_web_search が最高](https://zenn.dev/mizchi/articles/gemini-cli-for-google-search)
-
-"
+  - [gemini-cli の google_web_search が最高](https://zenn.dev/mizchi/articles/gemini-cli-for-google-search)
 ---
 昨日のはてなブックマークから気になった記事をAIで要約してお届けします。
 

@@ -3,20 +3,14 @@ layout: post
 title: "はてなブックマーク 2025年09月10日 の記事まとめ (6件)"
 date: 2025-09-11 08:13:55 +0900
 permalink: /2025/09/10/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2025年09月10日分の6件の記事をまとめました。
-
-- GitHub - oreilly-japan/deep-learning-from-scratch-6: 『ゼロから作る Deep Learning ❻』
-
-- Awesome-Nano-Banana-images/README_en.md at main · PicoTrex/Awesome-Nano-Banana-images
-
-- 『Oktaから内製IdPへの認証基盤移行（第1回） | BLOG - DeNA Engineering』へのコメント
-
-- Rails作者のDHH氏、独自開発したLinux OS「Omarchy」 をデモ。5分で最高の開発環境を導入。ターミナルUIとタイリングウィンドウが特徴
-
-- 1Passwordを使って、ローカルにファイル(~/.configや.env)として置かれてる生のパスワードなどを削除した
-
-- npmパッケージ/GitHub Actionsを利用する側/公開する側でサプライチェーン攻撃を防ぐためにやることメモ
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2025年09月10日分の6件の記事をまとめました。
+  - GitHub - oreilly-japan/deep-learning-from-scratch-6: 『ゼロから作る Deep Learning ❻』
+  - Awesome-Nano-Banana-images/README_en.md at main · PicoTrex/Awesome-Nano-Banana-images
+  - 『Oktaから内製IdPへの認証基盤移行（第1回） | BLOG - DeNA Engineering』へのコメント
+  - Rails作者のDHH氏、独自開発したLinux OS「Omarchy」 をデモ。5分で最高の開発環境を導入。ターミナルUIとタイリングウィンドウが特徴
+  - 1Passwordを使って、ローカルにファイル(~/.configや.env)として置かれてる生のパスワードなどを削除した
+  - npmパッケージ/GitHub Actionsを利用する側/公開する側でサプライチェーン攻撃を防ぐためにやることメモ 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2025年09月10日分の6件の記事をまとめました。

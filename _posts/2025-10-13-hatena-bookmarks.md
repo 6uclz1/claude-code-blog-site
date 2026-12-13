@@ -3,18 +3,13 @@ layout: post
 title: "はてなブックマーク 2025年10月13日 の記事まとめ (5件)"
 date: 2025-10-14 08:13:46 +0900
 permalink: /2025/10/13/hatena-bookmarks/
-excerpt: "はてなブックマークで気になった記事をAIで要約してお届けします。2025年10月13日分の5件の記事をまとめました。
-
-- ビジネスインテリジェンスの再解釈 : Amazon QuickSight から Amazon Quick Suite への進化 | Amazon Web Services
-
-- 2025年10月7日付けで発表されたAWSサービス終了・新規利用停止まとめ | DevelopersIO
-
-- 映画「８番出口」東京メトロ脱出ゲーム
-
-- 生成AI時代におけるAI・機械学習技術を用いたプロダクト開発の深化と進化 /evolving-ai-ml-products-in-genai-era
-
-- GitHubでサプライチェーン攻撃を防ぐ設定 - Plan 9とGo言語のブログ
-"
+excerpt: |-
+  はてなブックマークで気になった記事をAIで要約してお届けします。2025年10月13日分の5件の記事をまとめました。
+  - ビジネスインテリジェンスの再解釈 : Amazon QuickSight から Amazon Quick Suite への進化 | Amazon Web Services
+  - 2025年10月7日付けで発表されたAWSサービス終了・新規利用停止まとめ | DevelopersIO
+  - 映画「８番出口」東京メトロ脱出ゲーム
+  - 生成AI時代におけるAI・機械学習技術を用いたプロダクト開発の深化と進化 /evolving-ai-ml-products-in-genai-era
+  - GitHubでサプライチェーン攻撃を防ぐ設定 - Plan 9とGo言語のブログ 
 ---
 はてなブックマークで気になった記事をAIで要約してお届けします。
 2025年10月13日分の5件の記事をまとめました。
