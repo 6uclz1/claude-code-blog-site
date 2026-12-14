@@ -21,7 +21,7 @@
     "health-check": "tsx scripts/check-site-health.ts"
   },
   "dependencies": {
-    "@google/genai": "^2.32.0",
+    "@google/genai": "^3.9.0",
     "astro": "^7.5.1",
     "cheerio": "^1.2.0",
     "fast-xml-parser": "^5.12.1",
